@@ -1,0 +1,6414 @@
+{
+  "summary": {
+    "gold_rows": 30,
+    "pred_rows": 30,
+    "fields_count": 97,
+    "micro": {
+      "accuracy": 0.901965,
+      "precision": 0.775296,
+      "recall": 0.776316,
+      "f1": 0.775806
+    },
+    "macro": {
+      "accuracy": 0.901965,
+      "precision": 0.668964,
+      "recall": 0.688273,
+      "f1": 0.749072
+    }
+  },
+  "field_metrics": [
+    {
+      "field": "Тип подъема ST",
+      "total": 30,
+      "correct": 27,
+      "accuracy": 0.9,
+      "support_gold": 15,
+      "support_pred": 16,
+      "correct_present": 13,
+      "precision": 0.8125,
+      "recall": 0.866667,
+      "f1": 0.83871,
+      "false_positive": 3,
+      "false_negative": 2,
+      "mismatches": 3
+    },
+    {
+      "field": "Зубец Q",
+      "total": 30,
+      "correct": 29,
+      "accuracy": 0.966667,
+      "support_gold": 14,
+      "support_pred": 15,
+      "correct_present": 14,
+      "precision": 0.933333,
+      "recall": 1.0,
+      "f1": 0.965517,
+      "false_positive": 1,
+      "false_negative": 0,
+      "mismatches": 1
+    },
+    {
+      "field": "Тип инфаркта миокарда",
+      "total": 30,
+      "correct": 27,
+      "accuracy": 0.9,
+      "support_gold": 14,
+      "support_pred": 15,
+      "correct_present": 12,
+      "precision": 0.8,
+      "recall": 0.857143,
+      "f1": 0.827586,
+      "false_positive": 3,
+      "false_negative": 2,
+      "mismatches": 3
+    },
+    {
+      "field": "Локализация",
+      "total": 30,
+      "correct": 22,
+      "accuracy": 0.733333,
+      "support_gold": 20,
+      "support_pred": 14,
+      "correct_present": 12,
+      "precision": 0.857143,
+      "recall": 0.6,
+      "f1": 0.705882,
+      "false_positive": 2,
+      "false_negative": 8,
+      "mismatches": 8
+    },
+    {
+      "field": "Класс тяжести",
+      "total": 30,
+      "correct": 26,
+      "accuracy": 0.866667,
+      "support_gold": 4,
+      "support_pred": 0,
+      "correct_present": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null,
+      "false_positive": 0,
+      "false_negative": 4,
+      "mismatches": 4
+    },
+    {
+      "field": "ОНМК",
+      "total": 30,
+      "correct": 22,
+      "accuracy": 0.733333,
+      "support_gold": 7,
+      "support_pred": 7,
+      "correct_present": 3,
+      "precision": 0.428571,
+      "recall": 0.428571,
+      "f1": 0.428571,
+      "false_positive": 4,
+      "false_negative": 4,
+      "mismatches": 8
+    },
+    {
+      "field": "Дата ОНМК",
+      "total": 30,
+      "correct": 29,
+      "accuracy": 0.966667,
+      "support_gold": 2,
+      "support_pred": 1,
+      "correct_present": 1,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.666667,
+      "false_positive": 0,
+      "false_negative": 1,
+      "mismatches": 1
+    },
+    {
+      "field": "КАГ выполнена",
+      "total": 30,
+      "correct": 28,
+      "accuracy": 0.933333,
+      "support_gold": 25,
+      "support_pred": 23,
+      "correct_present": 23,
+      "precision": 1.0,
+      "recall": 0.92,
+      "f1": 0.958333,
+      "false_positive": 0,
+      "false_negative": 2,
+      "mismatches": 2
+    },
+    {
+      "field": "КАГ дата",
+      "total": 30,
+      "correct": 26,
+      "accuracy": 0.866667,
+      "support_gold": 22,
+      "support_pred": 20,
+      "correct_present": 18,
+      "precision": 0.9,
+      "recall": 0.818182,
+      "f1": 0.857143,
+      "false_positive": 2,
+      "false_negative": 4,
+      "mismatches": 4
+    },
+    {
+      "field": "ТБКА выполнена",
+      "total": 30,
+      "correct": 27,
+      "accuracy": 0.9,
+      "support_gold": 25,
+      "support_pred": 23,
+      "correct_present": 22,
+      "precision": 0.956522,
+      "recall": 0.88,
+      "f1": 0.916667,
+      "false_positive": 1,
+      "false_negative": 3,
+      "mismatches": 3
+    },
+    {
+      "field": "Дата ТБКА",
+      "total": 30,
+      "correct": 23,
+      "accuracy": 0.766667,
+      "support_gold": 18,
+      "support_pred": 11,
+      "correct_present": 11,
+      "precision": 1.0,
+      "recall": 0.611111,
+      "f1": 0.758621,
+      "false_positive": 0,
+      "false_negative": 7,
+      "mismatches": 7
+    },
+    {
+      "field": "Стентирование",
+      "total": 30,
+      "correct": 26,
+      "accuracy": 0.866667,
+      "support_gold": 10,
+      "support_pred": 6,
+      "correct_present": 6,
+      "precision": 1.0,
+      "recall": 0.6,
+      "f1": 0.75,
+      "false_positive": 0,
+      "false_negative": 4,
+      "mismatches": 4
+    },
+    {
+      "field": "Дата стентирования",
+      "total": 30,
+      "correct": 30,
+      "accuracy": 1.0,
+      "support_gold": 9,
+      "support_pred": 9,
+      "correct_present": 9,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive": 0,
+      "false_negative": 0,
+      "mismatches": 0
+    },
+    {
+      "field": "Тип стента",
+      "total": 30,
+      "correct": 27,
+      "accuracy": 0.9,
+      "support_gold": 9,
+      "support_pred": 9,
+      "correct_present": 6,
+      "precision": 0.666667,
+      "recall": 0.666667,
+      "f1": 0.666667,
+      "false_positive": 3,
+      "false_negative": 3,
+      "mismatches": 3
+    },
+    {
+      "field": "Флюорография выполнена",
+      "total": 30,
+      "correct": 23,
+      "accuracy": 0.766667,
+      "support_gold": 15,
+      "support_pred": 14,
+      "correct_present": 11,
+      "precision": 0.785714,
+      "recall": 0.733333,
+      "f1": 0.75862,
+      "false_positive": 3,
+      "false_negative": 4,
+      "mismatches": 7
+    },
+    {
+      "field": "Флюорография дата",
+      "total": 30,
+      "correct": 29,
+      "accuracy": 0.966667,
+      "support_gold": 3,
+      "support_pred": 3,
+      "correct_present": 2,
+      "precision": 0.666667,
+      "recall": 0.666667,
+      "f1": 0.666667,
+      "false_positive": 1,
+      "false_negative": 1,
+      "mismatches": 1
+    },
+    {
+      "field": "КТ ОГК выполнена",
+      "total": 30,
+      "correct": 27,
+      "accuracy": 0.9,
+      "support_gold": 5,
+      "support_pred": 2,
+      "correct_present": 2,
+      "precision": 1.0,
+      "recall": 0.4,
+      "f1": 0.571429,
+      "false_positive": 0,
+      "false_negative": 3,
+      "mismatches": 3
+    },
+    {
+      "field": "КТ ОГК дата",
+      "total": 30,
+      "correct": 27,
+      "accuracy": 0.9,
+      "support_gold": 5,
+      "support_pred": 2,
+      "correct_present": 2,
+      "precision": 1.0,
+      "recall": 0.4,
+      "f1": 0.571429,
+      "false_positive": 0,
+      "false_negative": 3,
+      "mismatches": 3
+    },
+    {
+      "field": "ЭКГ выполнена",
+      "total": 30,
+      "correct": 25,
+      "accuracy": 0.833333,
+      "support_gold": 7,
+      "support_pred": 4,
+      "correct_present": 2,
+      "precision": 0.5,
+      "recall": 0.285714,
+      "f1": 0.363636,
+      "false_positive": 2,
+      "false_negative": 5,
+      "mismatches": 5
+    },
+    {
+      "field": "ЭКГ дата",
+      "total": 30,
+      "correct": 23,
+      "accuracy": 0.766667,
+      "support_gold": 7,
+      "support_pred": 0,
+      "correct_present": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null,
+      "false_positive": 0,
+      "false_negative": 7,
+      "mismatches": 7
+    },
+    {
+      "field": "ЭКГ в динамике выполнена",
+      "total": 30,
+      "correct": 29,
+      "accuracy": 0.966667,
+      "support_gold": 3,
+      "support_pred": 4,
+      "correct_present": 3,
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1": 0.857143,
+      "false_positive": 1,
+      "false_negative": 0,
+      "mismatches": 1
+    },
+    {
+      "field": "ЭКГ в динамике дата",
+      "total": 30,
+      "correct": 27,
+      "accuracy": 0.9,
+      "support_gold": 3,
+      "support_pred": 3,
+      "correct_present": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "false_positive": 3,
+      "false_negative": 3,
+      "mismatches": 3
+    },
+    {
+      "field": "ЭКГ с нагрузкой выполнена",
+      "total": 30,
+      "correct": 29,
+      "accuracy": 0.966667,
+      "support_gold": 1,
+      "support_pred": 0,
+      "correct_present": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null,
+      "false_positive": 0,
+      "false_negative": 1,
+      "mismatches": 1
+    },
+    {
+      "field": "ЭКГ с нагрузкой дата",
+      "total": 30,
+      "correct": 29,
+      "accuracy": 0.966667,
+      "support_gold": 1,
+      "support_pred": 0,
+      "correct_present": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null,
+      "false_positive": 0,
+      "false_negative": 1,
+      "mismatches": 1
+    },
+    {
+      "field": "Суточное мониторирование ЭКГ выполнено",
+      "total": 30,
+      "correct": 30,
+      "accuracy": 1.0,
+      "support_gold": 0,
+      "support_pred": 0,
+      "correct_present": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "false_positive": 0,
+      "false_negative": 0,
+      "mismatches": 0
+    },
+    {
+      "field": "Суточное мониторирование ЭКГ дата",
+      "total": 30,
+      "correct": 30,
+      "accuracy": 1.0,
+      "support_gold": 0,
+      "support_pred": 0,
+      "correct_present": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "false_positive": 0,
+      "false_negative": 0,
+      "mismatches": 0
+    },
+    {
+      "field": "Суточное мониторирование АД выполнено",
+      "total": 30,
+      "correct": 28,
+      "accuracy": 0.933333,
+      "support_gold": 0,
+      "support_pred": 2,
+      "correct_present": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null,
+      "false_positive": 2,
+      "false_negative": 0,
+      "mismatches": 2
+    },
+    {
+      "field": "Суточное мониторирование АД дата",
+      "total": 30,
+      "correct": 30,
+      "accuracy": 1.0,
+      "support_gold": 0,
+      "support_pred": 0,
+      "correct_present": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "false_positive": 0,
+      "false_negative": 0,
+      "mismatches": 0
+    },
+    {
+      "field": "ЭхоКГ выполнена",
+      "total": 30,
+      "correct": 29,
+      "accuracy": 0.966667,
+      "support_gold": 0,
+      "support_pred": 1,
+      "correct_present": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null,
+      "false_positive": 1,
+      "false_negative": 0,
+      "mismatches": 1
+    },
+    {
+      "field": "ЭхоКГ дата",
+      "total": 30,
+      "correct": 30,
+      "accuracy": 1.0,
+      "support_gold": 0,
+      "support_pred": 0,
+      "correct_present": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "false_positive": 0,
+      "false_negative": 0,
+      "mismatches": 0
+    },
+    {
+      "field": "УЗИ сердца выполнено",
+      "total": 30,
+      "correct": 30,
+      "accuracy": 1.0,
+      "support_gold": 2,
+      "support_pred": 2,
+      "correct_present": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive": 0,
+      "false_negative": 0,
+      "mismatches": 0
+    },
+    {
+      "field": "УЗИ сердца дата",
+      "total": 30,
+      "correct": 30,
+      "accuracy": 1.0,
+      "support_gold": 2,
+      "support_pred": 2,
+      "correct_present": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive": 0,
+      "false_negative": 0,
+      "mismatches": 0
+    },
+    {
+      "field": "Стресс-ЭхоКГ выполнена",
+      "total": 30,
+      "correct": 29,
+      "accuracy": 0.966667,
+      "support_gold": 1,
+      "support_pred": 2,
+      "correct_present": 1,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.666667,
+      "false_positive": 1,
+      "false_negative": 0,
+      "mismatches": 1
+    },
+    {
+      "field": "Стресс-ЭхоКГ дата",
+      "total": 30,
+      "correct": 29,
+      "accuracy": 0.966667,
+      "support_gold": 1,
+      "support_pred": 0,
+      "correct_present": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null,
+      "false_positive": 0,
+      "false_negative": 1,
+      "mismatches": 1
+    },
+    {
+      "field": "Стресс ЭХО-КГ с ВЭМП выполнена",
+      "total": 30,
+      "correct": 29,
+      "accuracy": 0.966667,
+      "support_gold": 1,
+      "support_pred": 2,
+      "correct_present": 1,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.666667,
+      "false_positive": 1,
+      "false_negative": 0,
+      "mismatches": 1
+    },
+    {
+      "field": "Стресс ЭХО-КГ с ВЭМП дата",
+      "total": 30,
+      "correct": 30,
+      "accuracy": 1.0,
+      "support_gold": 1,
+      "support_pred": 1,
+      "correct_present": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive": 0,
+      "false_negative": 0,
+      "mismatches": 0
+    },
+    {
+      "field": "Наличие АГ",
+      "total": 30,
+      "correct": 27,
+      "accuracy": 0.9,
+      "support_gold": 25,
+      "support_pred": 22,
+      "correct_present": 22,
+      "precision": 1.0,
+      "recall": 0.88,
+      "f1": 0.93617,
+      "false_positive": 0,
+      "false_negative": 3,
+      "mismatches": 3
+    },
+    {
+      "field": "Длительность АГ",
+      "total": 30,
+      "correct": 21,
+      "accuracy": 0.7,
+      "support_gold": 14,
+      "support_pred": 11,
+      "correct_present": 7,
+      "precision": 0.636364,
+      "recall": 0.5,
+      "f1": 0.56,
+      "false_positive": 4,
+      "false_negative": 7,
+      "mismatches": 9
+    },
+    {
+      "field": "Максимальное повышение уровня АД",
+      "total": 30,
+      "correct": 29,
+      "accuracy": 0.966667,
+      "support_gold": 21,
+      "support_pred": 20,
+      "correct_present": 20,
+      "precision": 1.0,
+      "recall": 0.952381,
+      "f1": 0.97561,
+      "false_positive": 0,
+      "false_negative": 1,
+      "mismatches": 1
+    },
+    {
+      "field": "Удовлетворительное самочувствие при АД",
+      "total": 30,
+      "correct": 29,
+      "accuracy": 0.966667,
+      "support_gold": 16,
+      "support_pred": 15,
+      "correct_present": 15,
+      "precision": 1.0,
+      "recall": 0.9375,
+      "f1": 0.967742,
+      "false_positive": 0,
+      "false_negative": 1,
+      "mismatches": 1
+    },
+    {
+      "field": "Лекарственные препараты",
+      "total": 30,
+      "correct": 23.717858,
+      "accuracy": 0.790595,
+      "support_gold": 116,
+      "support_pred": 117,
+      "correct_present": 100,
+      "precision": 0.854701,
+      "recall": 0.862069,
+      "f1": 0.858369,
+      "false_positive": 17,
+      "false_negative": 16,
+      "mismatches": 19,
+      "metric_type": "array_of_medications"
+    },
+    {
+      "field": "Аллергоанамнез отягощен",
+      "total": 30,
+      "correct": 30,
+      "accuracy": 1.0,
+      "support_gold": 16,
+      "support_pred": 16,
+      "correct_present": 16,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive": 0,
+      "false_negative": 0,
+      "mismatches": 0
+    },
+    {
+      "field": "Туберкулез",
+      "total": 30,
+      "correct": 27,
+      "accuracy": 0.9,
+      "support_gold": 16,
+      "support_pred": 13,
+      "correct_present": 13,
+      "precision": 1.0,
+      "recall": 0.8125,
+      "f1": 0.896552,
+      "false_positive": 0,
+      "false_negative": 3,
+      "mismatches": 3
+    },
+    {
+      "field": "Описторхоз",
+      "total": 30,
+      "correct": 27,
+      "accuracy": 0.9,
+      "support_gold": 16,
+      "support_pred": 13,
+      "correct_present": 13,
+      "precision": 1.0,
+      "recall": 0.8125,
+      "f1": 0.896552,
+      "false_positive": 0,
+      "false_negative": 3,
+      "mismatches": 3
+    },
+    {
+      "field": "Вирусные гепатиты",
+      "total": 30,
+      "correct": 27,
+      "accuracy": 0.9,
+      "support_gold": 16,
+      "support_pred": 13,
+      "correct_present": 13,
+      "precision": 1.0,
+      "recall": 0.8125,
+      "f1": 0.896552,
+      "false_positive": 0,
+      "false_negative": 3,
+      "mismatches": 3
+    },
+    {
+      "field": "Язвенная болезнь желудка",
+      "total": 30,
+      "correct": 25,
+      "accuracy": 0.833333,
+      "support_gold": 1,
+      "support_pred": 6,
+      "correct_present": 1,
+      "precision": 0.166667,
+      "recall": 1.0,
+      "f1": 0.285715,
+      "false_positive": 5,
+      "false_negative": 0,
+      "mismatches": 5
+    },
+    {
+      "field": "Хроническая болезнь почек",
+      "total": 30,
+      "correct": 24,
+      "accuracy": 0.8,
+      "support_gold": 0,
+      "support_pred": 6,
+      "correct_present": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null,
+      "false_positive": 6,
+      "false_negative": 0,
+      "mismatches": 6
+    },
+    {
+      "field": "Фибрилляция предсердий",
+      "total": 30,
+      "correct": 22,
+      "accuracy": 0.733333,
+      "support_gold": 0,
+      "support_pred": 8,
+      "correct_present": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null,
+      "false_positive": 8,
+      "false_negative": 0,
+      "mismatches": 8
+    },
+    {
+      "field": "Хроническая сердечная недостаточность",
+      "total": 30,
+      "correct": 21,
+      "accuracy": 0.7,
+      "support_gold": 0,
+      "support_pred": 9,
+      "correct_present": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null,
+      "false_positive": 9,
+      "false_negative": 0,
+      "mismatches": 9
+    },
+    {
+      "field": "Заболевания щитовидной железы",
+      "total": 30,
+      "correct": 28,
+      "accuracy": 0.933333,
+      "support_gold": 0,
+      "support_pred": 2,
+      "correct_present": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null,
+      "false_positive": 2,
+      "false_negative": 0,
+      "mismatches": 2
+    },
+    {
+      "field": "Онкологические заболевания",
+      "total": 30,
+      "correct": 23,
+      "accuracy": 0.766667,
+      "support_gold": 0,
+      "support_pred": 7,
+      "correct_present": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null,
+      "false_positive": 7,
+      "false_negative": 0,
+      "mismatches": 7
+    },
+    {
+      "field": "Новая коронавирусная инфекция",
+      "total": 30,
+      "correct": 22,
+      "accuracy": 0.733333,
+      "support_gold": 7,
+      "support_pred": 9,
+      "correct_present": 4,
+      "precision": 0.444444,
+      "recall": 0.571429,
+      "f1": 0.5,
+      "false_positive": 5,
+      "false_negative": 3,
+      "mismatches": 8
+    },
+    {
+      "field": "Сахарный диабет",
+      "total": 30,
+      "correct": 29,
+      "accuracy": 0.966667,
+      "support_gold": 16,
+      "support_pred": 16,
+      "correct_present": 15,
+      "precision": 0.9375,
+      "recall": 0.9375,
+      "f1": 0.9375,
+      "false_positive": 1,
+      "false_negative": 1,
+      "mismatches": 1
+    },
+    {
+      "field": "Тип сахарного диабета",
+      "total": 30,
+      "correct": 30,
+      "accuracy": 1.0,
+      "support_gold": 0,
+      "support_pred": 0,
+      "correct_present": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "false_positive": 0,
+      "false_negative": 0,
+      "mismatches": 0
+    },
+    {
+      "field": "Дата начала сахарного диабета",
+      "total": 30,
+      "correct": 30,
+      "accuracy": 1.0,
+      "support_gold": 0,
+      "support_pred": 0,
+      "correct_present": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "false_positive": 0,
+      "false_negative": 0,
+      "mismatches": 0
+    },
+    {
+      "field": "Вакцинация от COVID-19",
+      "total": 30,
+      "correct": 21,
+      "accuracy": 0.7,
+      "support_gold": 9,
+      "support_pred": 0,
+      "correct_present": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null,
+      "false_positive": 0,
+      "false_negative": 9,
+      "mismatches": 9
+    },
+    {
+      "field": "Класс ТФН",
+      "total": 30,
+      "correct": 29,
+      "accuracy": 0.966667,
+      "support_gold": 1,
+      "support_pred": 0,
+      "correct_present": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null,
+      "false_positive": 0,
+      "false_negative": 1,
+      "mismatches": 1
+    },
+    {
+      "field": "Дистанция ходьбы при ТФН",
+      "total": 30,
+      "correct": 30,
+      "accuracy": 1.0,
+      "support_gold": 0,
+      "support_pred": 0,
+      "correct_present": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "false_positive": 0,
+      "false_negative": 0,
+      "mismatches": 0
+    },
+    {
+      "field": "Этажи при ТФН",
+      "total": 30,
+      "correct": 27,
+      "accuracy": 0.9,
+      "support_gold": 3,
+      "support_pred": 0,
+      "correct_present": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null,
+      "false_positive": 0,
+      "false_negative": 3,
+      "mismatches": 3
+    },
+    {
+      "field": "Креатинин",
+      "total": 30,
+      "correct": 30,
+      "accuracy": 1.0,
+      "support_gold": 2,
+      "support_pred": 2,
+      "correct_present": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive": 0,
+      "false_negative": 0,
+      "mismatches": 0
+    },
+    {
+      "field": "Целевое АД достигнуто",
+      "total": 30,
+      "correct": 22,
+      "accuracy": 0.733333,
+      "support_gold": 2,
+      "support_pred": 10,
+      "correct_present": 2,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.333333,
+      "false_positive": 8,
+      "false_negative": 0,
+      "mismatches": 8
+    },
+    {
+      "field": "Наследственный анамнез без особенностей",
+      "total": 30,
+      "correct": 24,
+      "accuracy": 0.8,
+      "support_gold": 3,
+      "support_pred": 9,
+      "correct_present": 3,
+      "precision": 0.333333,
+      "recall": 1.0,
+      "f1": 0.5,
+      "false_positive": 6,
+      "false_negative": 0,
+      "mismatches": 6
+    },
+    {
+      "field": "Наследственный анамнез не указывает",
+      "total": 30,
+      "correct": 21,
+      "accuracy": 0.7,
+      "support_gold": 1,
+      "support_pred": 10,
+      "correct_present": 1,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.181818,
+      "false_positive": 9,
+      "false_negative": 0,
+      "mismatches": 9
+    },
+    {
+      "field": "Наследственность отягощена по ИБС",
+      "total": 30,
+      "correct": 26,
+      "accuracy": 0.866667,
+      "support_gold": 2,
+      "support_pred": 6,
+      "correct_present": 2,
+      "precision": 0.333333,
+      "recall": 1.0,
+      "f1": 0.5,
+      "false_positive": 4,
+      "false_negative": 0,
+      "mismatches": 4
+    },
+    {
+      "field": "Наследственность отягощена по АГ",
+      "total": 30,
+      "correct": 24,
+      "accuracy": 0.8,
+      "support_gold": 0,
+      "support_pred": 6,
+      "correct_present": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null,
+      "false_positive": 6,
+      "false_negative": 0,
+      "mismatches": 6
+    },
+    {
+      "field": "Наследственность отягощена по сахарному диабету",
+      "total": 30,
+      "correct": 30,
+      "accuracy": 1.0,
+      "support_gold": 0,
+      "support_pred": 0,
+      "correct_present": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "false_positive": 0,
+      "false_negative": 0,
+      "mismatches": 0
+    },
+    {
+      "field": "Наследственность отягощена по заболеваниям щитовидной железы",
+      "total": 30,
+      "correct": 30,
+      "accuracy": 1.0,
+      "support_gold": 0,
+      "support_pred": 0,
+      "correct_present": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "false_positive": 0,
+      "false_negative": 0,
+      "mismatches": 0
+    },
+    {
+      "field": "Наследственность отягощена по эндокринологическим заболеваниям",
+      "total": 30,
+      "correct": 30,
+      "accuracy": 1.0,
+      "support_gold": 0,
+      "support_pred": 0,
+      "correct_present": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "false_positive": 0,
+      "false_negative": 0,
+      "mismatches": 0
+    },
+    {
+      "field": "Наследственность отягощена по онкологическим заболеваниям",
+      "total": 30,
+      "correct": 26,
+      "accuracy": 0.866667,
+      "support_gold": 0,
+      "support_pred": 4,
+      "correct_present": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null,
+      "false_positive": 4,
+      "false_negative": 0,
+      "mismatches": 4
+    },
+    {
+      "field": "ИМ у близких родственников",
+      "total": 30,
+      "correct": 30,
+      "accuracy": 1.0,
+      "support_gold": 2,
+      "support_pred": 2,
+      "correct_present": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive": 0,
+      "false_negative": 0,
+      "mismatches": 0
+    },
+    {
+      "field": "АГ у близких родственников",
+      "total": 30,
+      "correct": 28,
+      "accuracy": 0.933333,
+      "support_gold": 4,
+      "support_pred": 4,
+      "correct_present": 3,
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1": 0.75,
+      "false_positive": 1,
+      "false_negative": 1,
+      "mismatches": 2
+    },
+    {
+      "field": "ИБС у близких родственников",
+      "total": 30,
+      "correct": 30,
+      "accuracy": 1.0,
+      "support_gold": 0,
+      "support_pred": 0,
+      "correct_present": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "false_positive": 0,
+      "false_negative": 0,
+      "mismatches": 0
+    },
+    {
+      "field": "Сахарный диабет у близких родственников",
+      "total": 30,
+      "correct": 28,
+      "accuracy": 0.933333,
+      "support_gold": 0,
+      "support_pred": 2,
+      "correct_present": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null,
+      "false_positive": 2,
+      "false_negative": 0,
+      "mismatches": 2
+    },
+    {
+      "field": "Заболевания щитовидной железы у близких родственников",
+      "total": 30,
+      "correct": 28,
+      "accuracy": 0.933333,
+      "support_gold": 0,
+      "support_pred": 2,
+      "correct_present": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null,
+      "false_positive": 2,
+      "false_negative": 0,
+      "mismatches": 2
+    },
+    {
+      "field": "Онкологические заболевания у близких родственников",
+      "total": 30,
+      "correct": 27,
+      "accuracy": 0.9,
+      "support_gold": 2,
+      "support_pred": 1,
+      "correct_present": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "false_positive": 1,
+      "false_negative": 2,
+      "mismatches": 3
+    },
+    {
+      "field": "Курение",
+      "total": 30,
+      "correct": 29,
+      "accuracy": 0.966667,
+      "support_gold": 17,
+      "support_pred": 16,
+      "correct_present": 16,
+      "precision": 1.0,
+      "recall": 0.941176,
+      "f1": 0.969697,
+      "false_positive": 0,
+      "false_negative": 1,
+      "mismatches": 1
+    },
+    {
+      "field": "Стаж курения",
+      "total": 30,
+      "correct": 30,
+      "accuracy": 1.0,
+      "support_gold": 2,
+      "support_pred": 2,
+      "correct_present": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive": 0,
+      "false_negative": 0,
+      "mismatches": 0
+    },
+    {
+      "field": "Количество сигарет в день",
+      "total": 30,
+      "correct": 30,
+      "accuracy": 1.0,
+      "support_gold": 1,
+      "support_pred": 1,
+      "correct_present": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive": 0,
+      "false_negative": 0,
+      "mismatches": 0
+    },
+    {
+      "field": "Боли в грудной клетке",
+      "total": 30,
+      "correct": 28,
+      "accuracy": 0.933333,
+      "support_gold": 18,
+      "support_pred": 18,
+      "correct_present": 17,
+      "precision": 0.944444,
+      "recall": 0.944444,
+      "f1": 0.944444,
+      "false_positive": 1,
+      "false_negative": 1,
+      "mismatches": 2
+    },
+    {
+      "field": "Одышка",
+      "total": 30,
+      "correct": 26,
+      "accuracy": 0.866667,
+      "support_gold": 12,
+      "support_pred": 12,
+      "correct_present": 10,
+      "precision": 0.833333,
+      "recall": 0.833333,
+      "f1": 0.833333,
+      "false_positive": 2,
+      "false_negative": 2,
+      "mismatches": 4
+    },
+    {
+      "field": "Перебои в работе сердца",
+      "total": 30,
+      "correct": 22,
+      "accuracy": 0.733333,
+      "support_gold": 12,
+      "support_pred": 8,
+      "correct_present": 6,
+      "precision": 0.75,
+      "recall": 0.5,
+      "f1": 0.6,
+      "false_positive": 2,
+      "false_negative": 6,
+      "mismatches": 8
+    },
+    {
+      "field": "Повышение цифр АД",
+      "total": 30,
+      "correct": 12,
+      "accuracy": 0.4,
+      "support_gold": 14,
+      "support_pred": 24,
+      "correct_present": 6,
+      "precision": 0.25,
+      "recall": 0.428571,
+      "f1": 0.315789,
+      "false_positive": 18,
+      "false_negative": 8,
+      "mismatches": 18
+    },
+    {
+      "field": "Отеки нижних конечностей",
+      "total": 30,
+      "correct": 21,
+      "accuracy": 0.7,
+      "support_gold": 9,
+      "support_pred": 10,
+      "correct_present": 5,
+      "precision": 0.5,
+      "recall": 0.555556,
+      "f1": 0.526316,
+      "false_positive": 5,
+      "false_negative": 4,
+      "mismatches": 9
+    },
+    {
+      "field": "Головокружение",
+      "total": 30,
+      "correct": 21,
+      "accuracy": 0.7,
+      "support_gold": 8,
+      "support_pred": 1,
+      "correct_present": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "false_positive": 1,
+      "false_negative": 8,
+      "mismatches": 9
+    },
+    {
+      "field": "Обморок",
+      "total": 30,
+      "correct": 23,
+      "accuracy": 0.766667,
+      "support_gold": 9,
+      "support_pred": 4,
+      "correct_present": 3,
+      "precision": 0.75,
+      "recall": 0.333333,
+      "f1": 0.461538,
+      "false_positive": 1,
+      "false_negative": 6,
+      "mismatches": 7
+    },
+    {
+      "field": "Рост, см",
+      "total": 30,
+      "correct": 30,
+      "accuracy": 1.0,
+      "support_gold": 17,
+      "support_pred": 17,
+      "correct_present": 17,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive": 0,
+      "false_negative": 0,
+      "mismatches": 0
+    },
+    {
+      "field": "Вес, кг",
+      "total": 30,
+      "correct": 30,
+      "accuracy": 1.0,
+      "support_gold": 17,
+      "support_pred": 17,
+      "correct_present": 17,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive": 0,
+      "false_negative": 0,
+      "mismatches": 0
+    },
+    {
+      "field": "ИМТ",
+      "total": 30,
+      "correct": 30,
+      "accuracy": 1.0,
+      "support_gold": 17,
+      "support_pred": 17,
+      "correct_present": 17,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive": 0,
+      "false_negative": 0,
+      "mismatches": 0
+    },
+    {
+      "field": "Температура",
+      "total": 30,
+      "correct": 30,
+      "accuracy": 1.0,
+      "support_gold": 11,
+      "support_pred": 11,
+      "correct_present": 11,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive": 0,
+      "false_negative": 0,
+      "mismatches": 0
+    },
+    {
+      "field": "SpO2",
+      "total": 30,
+      "correct": 30,
+      "accuracy": 1.0,
+      "support_gold": 16,
+      "support_pred": 16,
+      "correct_present": 16,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive": 0,
+      "false_negative": 0,
+      "mismatches": 0
+    },
+    {
+      "field": "ОХС",
+      "total": 30,
+      "correct": 30,
+      "accuracy": 1.0,
+      "support_gold": 2,
+      "support_pred": 2,
+      "correct_present": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive": 0,
+      "false_negative": 0,
+      "mismatches": 0
+    },
+    {
+      "field": "ЛПНП",
+      "total": 30,
+      "correct": 30,
+      "accuracy": 1.0,
+      "support_gold": 3,
+      "support_pred": 3,
+      "correct_present": 3,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive": 0,
+      "false_negative": 0,
+      "mismatches": 0
+    },
+    {
+      "field": "ЛПВП",
+      "total": 30,
+      "correct": 29,
+      "accuracy": 0.966667,
+      "support_gold": 3,
+      "support_pred": 2,
+      "correct_present": 2,
+      "precision": 1.0,
+      "recall": 0.666667,
+      "f1": 0.8,
+      "false_positive": 0,
+      "false_negative": 1,
+      "mismatches": 1
+    },
+    {
+      "field": "ТГ",
+      "total": 30,
+      "correct": 29,
+      "accuracy": 0.966667,
+      "support_gold": 3,
+      "support_pred": 2,
+      "correct_present": 2,
+      "precision": 1.0,
+      "recall": 0.666667,
+      "f1": 0.8,
+      "false_positive": 0,
+      "false_negative": 1,
+      "mismatches": 1
+    },
+    {
+      "field": "Мочевая кислота",
+      "total": 30,
+      "correct": 28,
+      "accuracy": 0.933333,
+      "support_gold": 2,
+      "support_pred": 0,
+      "correct_present": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null,
+      "false_positive": 0,
+      "false_negative": 2,
+      "mismatches": 2
+    },
+    {
+      "field": "Гликированный гемоглобин",
+      "total": 30,
+      "correct": 30,
+      "accuracy": 1.0,
+      "support_gold": 4,
+      "support_pred": 4,
+      "correct_present": 4,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive": 0,
+      "false_negative": 0,
+      "mismatches": 0
+    },
+    {
+      "field": "Глюкоза",
+      "total": 30,
+      "correct": 30,
+      "accuracy": 1.0,
+      "support_gold": 0,
+      "support_pred": 0,
+      "correct_present": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "false_positive": 0,
+      "false_negative": 0,
+      "mismatches": 0
+    }
+  ],
+  "mismatches": [
+    {
+      "anamnesis_id": "382260c5-a0e2-5258-ae48-164cb21483f2",
+      "field": "Тип подъема ST",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "1a9a9434-986a-532e-b9f8-0c036e2ecd61",
+      "field": "Тип подъема ST",
+      "reason": "value_mismatch",
+      "gold": true,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "e7c4c8e9-c9af-5a37-a4ae-8824028c998c",
+      "field": "Тип подъема ST",
+      "reason": "value_mismatch",
+      "gold": true,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "382260c5-a0e2-5258-ae48-164cb21483f2",
+      "field": "Зубец Q",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "c5f9bcb1-6d31-4ec3-93aa-3d9e6a0e02a8",
+      "field": "Тип инфаркта миокарда",
+      "reason": "value_mismatch",
+      "gold": "тип 2",
+      "pred": "тип 1"
+    },
+    {
+      "anamnesis_id": "283f770a-c8bb-5a79-af0a-b97e6a551faa",
+      "field": "Тип инфаркта миокарда",
+      "reason": "value_mismatch",
+      "gold": "тип 2",
+      "pred": "тип 1"
+    },
+    {
+      "anamnesis_id": "382260c5-a0e2-5258-ae48-164cb21483f2",
+      "field": "Тип инфаркта миокарда",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": "тип 2"
+    },
+    {
+      "anamnesis_id": "a7079d4e-1b25-5f86-8c38-05cdf2f6dd32",
+      "field": "Локализация",
+      "reason": "value_mismatch",
+      "gold": "апикально-боковая",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "d6f917ea-8512-5147-a28e-f538147aff7d",
+      "field": "Локализация",
+      "reason": "value_mismatch",
+      "gold": "апикально-боковая",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "382260c5-a0e2-5258-ae48-164cb21483f2",
+      "field": "Локализация",
+      "reason": "value_mismatch",
+      "gold": "апикально-боковая",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "9437a6fd-b91c-5644-88dc-05b301532583",
+      "field": "Локализация",
+      "reason": "value_mismatch",
+      "gold": "нижней стенки левого желудочка",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "2a835dad-7c5c-5935-92b1-ce11d54069ad",
+      "field": "Локализация",
+      "reason": "value_mismatch",
+      "gold": "нижней стенки левого желудочка",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "1a9a9434-986a-532e-b9f8-0c036e2ecd61",
+      "field": "Локализация",
+      "reason": "value_mismatch",
+      "gold": "нижняя",
+      "pred": "нижней стенки левого желудочка"
+    },
+    {
+      "anamnesis_id": "656640e8-104b-5435-bbe2-b427ca2f60a1",
+      "field": "Локализация",
+      "reason": "value_mismatch",
+      "gold": "нижняя",
+      "pred": "нижней стенки левого желудочка"
+    },
+    {
+      "anamnesis_id": "e7c4c8e9-c9af-5a37-a4ae-8824028c998c",
+      "field": "Локализация",
+      "reason": "value_mismatch",
+      "gold": "передне-апикальная",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "8bd1ef8e-362b-54b7-af04-b5a42ee52517",
+      "field": "Класс тяжести",
+      "reason": "value_mismatch",
+      "gold": "2 ступень двигательной активности",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "b6d5a3b5-d7d8-5171-840c-ec5406562fcd",
+      "field": "Класс тяжести",
+      "reason": "value_mismatch",
+      "gold": "2 ступень реабилитации",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "748508df-b184-5b05-9d0b-c79280e18f8e",
+      "field": "Класс тяжести",
+      "reason": "value_mismatch",
+      "gold": "2 ступень реабилитации",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "c6ee1c26-84a3-5a32-9a66-fa60165bc8e5",
+      "field": "Класс тяжести",
+      "reason": "value_mismatch",
+      "gold": "2 ступень реабилитации",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "b6d5d21d-12c7-4c51-8c74-5b3c8f0f75a1",
+      "field": "ОНМК",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "0d48d89d-12e4-4b1a-a58e-2d5f74d0e3d8",
+      "field": "ОНМК",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "35db0f35-0738-4d2c-b98f-b8b8c73cb8d7",
+      "field": "ОНМК",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "283f770a-c8bb-5a79-af0a-b97e6a551faa",
+      "field": "ОНМК",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "9437a6fd-b91c-5644-88dc-05b301532583",
+      "field": "ОНМК",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "2a835dad-7c5c-5935-92b1-ce11d54069ad",
+      "field": "ОНМК",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "33f33324-f534-53b2-8f40-96a842693730",
+      "field": "ОНМК",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "7a95819e-0b34-5533-aac9-0cd1d25f3c86",
+      "field": "ОНМК",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "17801e6b-159d-51e9-90aa-7b7c7e5e589b",
+      "field": "Дата ОНМК",
+      "reason": "value_mismatch",
+      "gold": "01.01.2010",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "c5f9bcb1-6d31-4ec3-93aa-3d9e6a0e02a8",
+      "field": "КАГ выполнена",
+      "reason": "value_mismatch",
+      "gold": true,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "33f33324-f534-53b2-8f40-96a842693730",
+      "field": "КАГ выполнена",
+      "reason": "value_mismatch",
+      "gold": true,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "c5f9bcb1-6d31-4ec3-93aa-3d9e6a0e02a8",
+      "field": "КАГ дата",
+      "reason": "value_mismatch",
+      "gold": "12.02.2023",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "9437a6fd-b91c-5644-88dc-05b301532583",
+      "field": "КАГ дата",
+      "reason": "value_mismatch",
+      "gold": "19.02.2023",
+      "pred": "20.02.2023"
+    },
+    {
+      "anamnesis_id": "2a835dad-7c5c-5935-92b1-ce11d54069ad",
+      "field": "КАГ дата",
+      "reason": "value_mismatch",
+      "gold": "19.02.2023",
+      "pred": "20.02.2023"
+    },
+    {
+      "anamnesis_id": "33f33324-f534-53b2-8f40-96a842693730",
+      "field": "КАГ дата",
+      "reason": "value_mismatch",
+      "gold": "02.05.2023",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "c5f9bcb1-6d31-4ec3-93aa-3d9e6a0e02a8",
+      "field": "ТБКА выполнена",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "283f770a-c8bb-5a79-af0a-b97e6a551faa",
+      "field": "ТБКА выполнена",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "de4d69f8-bcbc-5b50-8d08-1ef9760883c0",
+      "field": "ТБКА выполнена",
+      "reason": "value_mismatch",
+      "gold": true,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "9437a6fd-b91c-5644-88dc-05b301532583",
+      "field": "Дата ТБКА",
+      "reason": "value_mismatch",
+      "gold": "19.02.2023",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "2a835dad-7c5c-5935-92b1-ce11d54069ad",
+      "field": "Дата ТБКА",
+      "reason": "value_mismatch",
+      "gold": "19.02.2023",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "33f33324-f534-53b2-8f40-96a842693730",
+      "field": "Дата ТБКА",
+      "reason": "value_mismatch",
+      "gold": "02.05.2023",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "12e8dd90-5b7f-5eae-8373-0f54b575fe92",
+      "field": "Дата ТБКА",
+      "reason": "value_mismatch",
+      "gold": "03.05.2023",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "427e2ba7-f10f-5f3f-a9bf-2a7863c4f565",
+      "field": "Дата ТБКА",
+      "reason": "value_mismatch",
+      "gold": "03.05.2023",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "6a97158e-6230-5b4c-ab7f-1791a2a24942",
+      "field": "Дата ТБКА",
+      "reason": "value_mismatch",
+      "gold": "03.05.2023",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "9eb12576-514f-5261-b693-9dd610b7227e",
+      "field": "Дата ТБКА",
+      "reason": "value_mismatch",
+      "gold": "03.05.2023",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "b6d5d21d-12c7-4c51-8c74-5b3c8f0f75a1",
+      "field": "Стентирование",
+      "reason": "value_mismatch",
+      "gold": "стентирование передней межжелудочковой ветви",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "0d48d89d-12e4-4b1a-a58e-2d5f74d0e3d8",
+      "field": "Стентирование",
+      "reason": "value_mismatch",
+      "gold": "стентирование передней межжелудочковой ветви",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "5839933f-9298-5f92-b4e7-51f505de25a5",
+      "field": "Стентирование",
+      "reason": "value_mismatch",
+      "gold": "стентирование передней межжелудочковой артерии",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "e7c4c8e9-c9af-5a37-a4ae-8824028c998c",
+      "field": "Стентирование",
+      "reason": "value_mismatch",
+      "gold": "стентирование правой коронарной артерии",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "8601803d-67e4-5565-9a84-4315eb03b9ef",
+      "field": "Тип стента",
+      "reason": "value_mismatch",
+      "gold": "стент с лекарственным покрытием Synergy 4 мм × 24 мм",
+      "pred": "Synergy 4 мм × 24 мм"
+    },
+    {
+      "anamnesis_id": "4725d3f5-ad9e-5932-b1c4-24c4216d4aa9",
+      "field": "Тип стента",
+      "reason": "value_mismatch",
+      "gold": "стент с лекарственным покрытием Synergy 4 мм × 24 мм",
+      "pred": "Synergy 4 мм × 24 мм"
+    },
+    {
+      "anamnesis_id": "af2727c6-ba1f-528f-8e4f-74642948ab32",
+      "field": "Тип стента",
+      "reason": "value_mismatch",
+      "gold": "стент с лекарственным покрытием Synergy 4 мм × 24 мм",
+      "pred": "Synergy 4 мм × 24 мм"
+    },
+    {
+      "anamnesis_id": "8c7a1f62-5e42-4a3d-8a8f-7b9d47d2e1c4",
+      "field": "Флюорография выполнена",
+      "reason": "value_mismatch",
+      "gold": true,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "9437a6fd-b91c-5644-88dc-05b301532583",
+      "field": "Флюорография выполнена",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "2a835dad-7c5c-5935-92b1-ce11d54069ad",
+      "field": "Флюорография выполнена",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "b6d5a3b5-d7d8-5171-840c-ec5406562fcd",
+      "field": "Флюорография выполнена",
+      "reason": "value_mismatch",
+      "gold": true,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "748508df-b184-5b05-9d0b-c79280e18f8e",
+      "field": "Флюорография выполнена",
+      "reason": "value_mismatch",
+      "gold": true,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "c6ee1c26-84a3-5a32-9a66-fa60165bc8e5",
+      "field": "Флюорография выполнена",
+      "reason": "value_mismatch",
+      "gold": true,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "8601803d-67e4-5565-9a84-4315eb03b9ef",
+      "field": "Флюорография выполнена",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "e7c4c8e9-c9af-5a37-a4ae-8824028c998c",
+      "field": "Флюорография дата",
+      "reason": "value_mismatch",
+      "gold": "01.01.2023",
+      "pred": "20.03.2023"
+    },
+    {
+      "anamnesis_id": "12e8dd90-5b7f-5eae-8373-0f54b575fe92",
+      "field": "КТ ОГК выполнена",
+      "reason": "value_mismatch",
+      "gold": true,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "427e2ba7-f10f-5f3f-a9bf-2a7863c4f565",
+      "field": "КТ ОГК выполнена",
+      "reason": "value_mismatch",
+      "gold": true,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "6a97158e-6230-5b4c-ab7f-1791a2a24942",
+      "field": "КТ ОГК выполнена",
+      "reason": "value_mismatch",
+      "gold": true,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "12e8dd90-5b7f-5eae-8373-0f54b575fe92",
+      "field": "КТ ОГК дата",
+      "reason": "value_mismatch",
+      "gold": "03.05.2023",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "427e2ba7-f10f-5f3f-a9bf-2a7863c4f565",
+      "field": "КТ ОГК дата",
+      "reason": "value_mismatch",
+      "gold": "03.05.2023",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "6a97158e-6230-5b4c-ab7f-1791a2a24942",
+      "field": "КТ ОГК дата",
+      "reason": "value_mismatch",
+      "gold": "03.05.2023",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "9437a6fd-b91c-5644-88dc-05b301532583",
+      "field": "ЭКГ выполнена",
+      "reason": "value_mismatch",
+      "gold": true,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "2a835dad-7c5c-5935-92b1-ce11d54069ad",
+      "field": "ЭКГ выполнена",
+      "reason": "value_mismatch",
+      "gold": true,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "12e8dd90-5b7f-5eae-8373-0f54b575fe92",
+      "field": "ЭКГ выполнена",
+      "reason": "value_mismatch",
+      "gold": true,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "427e2ba7-f10f-5f3f-a9bf-2a7863c4f565",
+      "field": "ЭКГ выполнена",
+      "reason": "value_mismatch",
+      "gold": true,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "6a97158e-6230-5b4c-ab7f-1791a2a24942",
+      "field": "ЭКГ выполнена",
+      "reason": "value_mismatch",
+      "gold": true,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "9437a6fd-b91c-5644-88dc-05b301532583",
+      "field": "ЭКГ дата",
+      "reason": "value_mismatch",
+      "gold": "19.02.2023",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "2a835dad-7c5c-5935-92b1-ce11d54069ad",
+      "field": "ЭКГ дата",
+      "reason": "value_mismatch",
+      "gold": "19.02.2023",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "33f33324-f534-53b2-8f40-96a842693730",
+      "field": "ЭКГ дата",
+      "reason": "value_mismatch",
+      "gold": "02.05.2023",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "12e8dd90-5b7f-5eae-8373-0f54b575fe92",
+      "field": "ЭКГ дата",
+      "reason": "value_mismatch",
+      "gold": "02.05.2023",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "427e2ba7-f10f-5f3f-a9bf-2a7863c4f565",
+      "field": "ЭКГ дата",
+      "reason": "value_mismatch",
+      "gold": "10.05.2023",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "6a97158e-6230-5b4c-ab7f-1791a2a24942",
+      "field": "ЭКГ дата",
+      "reason": "value_mismatch",
+      "gold": "10.05.2023",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "9eb12576-514f-5261-b693-9dd610b7227e",
+      "field": "ЭКГ дата",
+      "reason": "value_mismatch",
+      "gold": "10.05.2023",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "33f33324-f534-53b2-8f40-96a842693730",
+      "field": "ЭКГ в динамике выполнена",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "427e2ba7-f10f-5f3f-a9bf-2a7863c4f565",
+      "field": "ЭКГ в динамике дата",
+      "reason": "value_mismatch",
+      "gold": "01.09.2023",
+      "pred": "10.05.2023"
+    },
+    {
+      "anamnesis_id": "6a97158e-6230-5b4c-ab7f-1791a2a24942",
+      "field": "ЭКГ в динамике дата",
+      "reason": "value_mismatch",
+      "gold": "01.09.2023",
+      "pred": "10.05.2023"
+    },
+    {
+      "anamnesis_id": "9eb12576-514f-5261-b693-9dd610b7227e",
+      "field": "ЭКГ в динамике дата",
+      "reason": "value_mismatch",
+      "gold": "01.09.2023",
+      "pred": "10.05.2023"
+    },
+    {
+      "anamnesis_id": "9eb12576-514f-5261-b693-9dd610b7227e",
+      "field": "ЭКГ с нагрузкой выполнена",
+      "reason": "value_mismatch",
+      "gold": true,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "9eb12576-514f-5261-b693-9dd610b7227e",
+      "field": "ЭКГ с нагрузкой дата",
+      "reason": "value_mismatch",
+      "gold": "14.05.2024",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "7a95819e-0b34-5533-aac9-0cd1d25f3c86",
+      "field": "Суточное мониторирование АД выполнено",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "de4d69f8-bcbc-5b50-8d08-1ef9760883c0",
+      "field": "Суточное мониторирование АД выполнено",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "9eb12576-514f-5261-b693-9dd610b7227e",
+      "field": "ЭхоКГ выполнена",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "35db0f35-0738-4d2c-b98f-b8b8c73cb8d7",
+      "field": "Стресс-ЭхоКГ выполнена",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "9eb12576-514f-5261-b693-9dd610b7227e",
+      "field": "Стресс-ЭхоКГ дата",
+      "reason": "value_mismatch",
+      "gold": "14.05.2024",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "9eb12576-514f-5261-b693-9dd610b7227e",
+      "field": "Стресс ЭХО-КГ с ВЭМП выполнена",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "c5f9bcb1-6d31-4ec3-93aa-3d9e6a0e02a8",
+      "field": "Наличие АГ",
+      "reason": "value_mismatch",
+      "gold": true,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "2a835dad-7c5c-5935-92b1-ce11d54069ad",
+      "field": "Наличие АГ",
+      "reason": "value_mismatch",
+      "gold": true,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "5839933f-9298-5f92-b4e7-51f505de25a5",
+      "field": "Наличие АГ",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "17801e6b-159d-51e9-90aa-7b7c7e5e589b",
+      "field": "Длительность АГ",
+      "reason": "value_mismatch",
+      "gold": "01.01.2016",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "d6f917ea-8512-5147-a28e-f538147aff7d",
+      "field": "Длительность АГ",
+      "reason": "value_mismatch",
+      "gold": "01.01.2006",
+      "pred": "01.01.2004"
+    },
+    {
+      "anamnesis_id": "382260c5-a0e2-5258-ae48-164cb21483f2",
+      "field": "Длительность АГ",
+      "reason": "value_mismatch",
+      "gold": "01.01.2006",
+      "pred": "01.01.2003"
+    },
+    {
+      "anamnesis_id": "1a9a9434-986a-532e-b9f8-0c036e2ecd61",
+      "field": "Длительность АГ",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": "01.01.2006"
+    },
+    {
+      "anamnesis_id": "de4d69f8-bcbc-5b50-8d08-1ef9760883c0",
+      "field": "Длительность АГ",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": "01.01.2006"
+    },
+    {
+      "anamnesis_id": "12e8dd90-5b7f-5eae-8373-0f54b575fe92",
+      "field": "Длительность АГ",
+      "reason": "value_mismatch",
+      "gold": "01.01.2006",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "427e2ba7-f10f-5f3f-a9bf-2a7863c4f565",
+      "field": "Длительность АГ",
+      "reason": "value_mismatch",
+      "gold": "01.01.2006",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "6a97158e-6230-5b4c-ab7f-1791a2a24942",
+      "field": "Длительность АГ",
+      "reason": "value_mismatch",
+      "gold": "01.01.2006",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "9eb12576-514f-5261-b693-9dd610b7227e",
+      "field": "Длительность АГ",
+      "reason": "value_mismatch",
+      "gold": "01.01.2006",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "12e8dd90-5b7f-5eae-8373-0f54b575fe92",
+      "field": "Максимальное повышение уровня АД",
+      "reason": "value_mismatch",
+      "gold": "200/90",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "17801e6b-159d-51e9-90aa-7b7c7e5e589b",
+      "field": "Удовлетворительное самочувствие при АД",
+      "reason": "value_mismatch",
+      "gold": "120-130/...",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "b6d5d21d-12c7-4c51-8c74-5b3c8f0f75a1",
+      "field": "Лекарственные препараты",
+      "reason": "medications_mismatch",
+      "medication_accuracy": 0.857143,
+      "row_score": 0.857143,
+      "name_precision": 0.857143,
+      "name_recall": 0.857143,
+      "missed_names": [
+        "клопидогрел"
+      ],
+      "extra_names": [
+        "тикагрелор"
+      ],
+      "per_med": [
+        {
+          "препарат": "амлодипин",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "амлодипин",
+              "pred": "амлодипин",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 5,
+              "pred": 5,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "аск",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "аск",
+              "pred": "аск",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 75,
+              "pred": 75,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "аторвастатин",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "аторвастатин",
+              "pred": "аторвастатин",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 80,
+              "pred": 80,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "бисопролол",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "бисопролол",
+              "pred": "бисопролол",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 2.5,
+              "pred": 2.5,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "клопидогрел",
+          "found": false,
+          "score": 0.0,
+          "matches": {
+            "название": {
+              "gold": "клопидогрел",
+              "pred": null,
+              "match": false
+            },
+            "дозировка_мг": {
+              "gold": 75,
+              "pred": null,
+              "match": false
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": false
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": false
+            }
+          }
+        },
+        {
+          "препарат": "омепразол",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "омепразол",
+              "pred": "омепразол",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 20,
+              "pred": 20,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "периндоприл",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "периндоприл",
+              "pred": "периндоприл",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 5,
+              "pred": 5,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "anamnesis_id": "0d48d89d-12e4-4b1a-a58e-2d5f74d0e3d8",
+      "field": "Лекарственные препараты",
+      "reason": "medications_mismatch",
+      "medication_accuracy": 0.857143,
+      "row_score": 0.857143,
+      "name_precision": 0.857143,
+      "name_recall": 0.857143,
+      "missed_names": [
+        "клопидогрел"
+      ],
+      "extra_names": [
+        "тикагрелор"
+      ],
+      "per_med": [
+        {
+          "препарат": "амлодипин",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "амлодипин",
+              "pred": "амлодипин",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 5,
+              "pred": 5,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "аск",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "аск",
+              "pred": "аск",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 75,
+              "pred": 75,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "аторвастатин",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "аторвастатин",
+              "pred": "аторвастатин",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 80,
+              "pred": 80,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "бисопролол",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "бисопролол",
+              "pred": "бисопролол",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 2.5,
+              "pred": 2.5,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "клопидогрел",
+          "found": false,
+          "score": 0.0,
+          "matches": {
+            "название": {
+              "gold": "клопидогрел",
+              "pred": null,
+              "match": false
+            },
+            "дозировка_мг": {
+              "gold": 75,
+              "pred": null,
+              "match": false
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": false
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": false
+            }
+          }
+        },
+        {
+          "препарат": "омепразол",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "омепразол",
+              "pred": "омепразол",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 20,
+              "pred": 20,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "периндоприл",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "периндоприл",
+              "pred": "периндоприл",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 5,
+              "pred": 5,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "anamnesis_id": "35db0f35-0738-4d2c-b98f-b8b8c73cb8d7",
+      "field": "Лекарственные препараты",
+      "reason": "medications_mismatch",
+      "medication_accuracy": 0.857143,
+      "row_score": 0.857143,
+      "name_precision": 0.857143,
+      "name_recall": 0.857143,
+      "missed_names": [
+        "клопидогрел"
+      ],
+      "extra_names": [
+        "тикагрелор"
+      ],
+      "per_med": [
+        {
+          "препарат": "амлодипин",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "амлодипин",
+              "pred": "амлодипин",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 10,
+              "pred": 10,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "аск",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "аск",
+              "pred": "аск",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 75,
+              "pred": 75,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "аторвастатин",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "аторвастатин",
+              "pred": "аторвастатин",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 80,
+              "pred": 80,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "бисопролол",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "бисопролол",
+              "pred": "бисопролол",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 2.5,
+              "pred": 2.5,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "клопидогрел",
+          "found": false,
+          "score": 0.0,
+          "matches": {
+            "название": {
+              "gold": "клопидогрел",
+              "pred": null,
+              "match": false
+            },
+            "дозировка_мг": {
+              "gold": 75,
+              "pred": null,
+              "match": false
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": false
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": false
+            }
+          }
+        },
+        {
+          "препарат": "омепразол",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "омепразол",
+              "pred": "омепразол",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 20,
+              "pred": 20,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "периндоприл",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "периндоприл",
+              "pred": "периндоприл",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 4,
+              "pred": 4,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "anamnesis_id": "17801e6b-159d-51e9-90aa-7b7c7e5e589b",
+      "field": "Лекарственные препараты",
+      "reason": "medications_mismatch",
+      "medication_accuracy": 0.8,
+      "row_score": 0.8,
+      "name_precision": 0.8,
+      "name_recall": 0.8,
+      "missed_names": [
+        "аск"
+      ],
+      "extra_names": [
+        "кардиомангнил"
+      ],
+      "per_med": [
+        {
+          "препарат": "аск",
+          "found": false,
+          "score": 0.0,
+          "matches": {
+            "название": {
+              "gold": "аск",
+              "pred": null,
+              "match": false
+            },
+            "дозировка_мг": {
+              "gold": 75,
+              "pred": null,
+              "match": false
+            },
+            "кратность_приема_в_день": {
+              "gold": 1,
+              "pred": null,
+              "match": false
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": false
+            }
+          }
+        },
+        {
+          "препарат": "аторвастатин",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "аторвастатин",
+              "pred": "аторвастатин",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 80,
+              "pred": 80,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": 1,
+              "pred": 1,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "бисопролол",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "бисопролол",
+              "pred": "бисопролол",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 5,
+              "pred": 5,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": 1,
+              "pred": 1,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "моксонидин",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "моксонидин",
+              "pred": "моксонидин",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 0.4,
+              "pred": 0.4,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": 2,
+              "pred": 2,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "тикагрелор",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "тикагрелор",
+              "pred": "тикагрелор",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 90,
+              "pred": 90,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": 2,
+              "pred": 2,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "anamnesis_id": "a7079d4e-1b25-5f86-8c38-05cdf2f6dd32",
+      "field": "Лекарственные препараты",
+      "reason": "medications_mismatch",
+      "medication_accuracy": 0.857143,
+      "row_score": 0.857143,
+      "name_precision": 0.857143,
+      "name_recall": 0.857143,
+      "missed_names": [
+        "аск"
+      ],
+      "extra_names": [
+        "кардиомангнил"
+      ],
+      "per_med": [
+        {
+          "препарат": "аск",
+          "found": false,
+          "score": 0.0,
+          "matches": {
+            "название": {
+              "gold": "аск",
+              "pred": null,
+              "match": false
+            },
+            "дозировка_мг": {
+              "gold": 75,
+              "pred": null,
+              "match": false
+            },
+            "кратность_приема_в_день": {
+              "gold": 1,
+              "pred": null,
+              "match": false
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": false
+            }
+          }
+        },
+        {
+          "препарат": "аторвастатин",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "аторвастатин",
+              "pred": "аторвастатин",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 80,
+              "pred": 80,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": 1,
+              "pred": 1,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "бисопролол",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "бисопролол",
+              "pred": "бисопролол",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 5,
+              "pred": 5,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": 1,
+              "pred": 1,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "доксазозин",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "доксазозин",
+              "pred": "доксазозин",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 4,
+              "pred": 4,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": 1,
+              "pred": 1,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "омепразол",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "омепразол",
+              "pred": "омепразол",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 20,
+              "pred": 20,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": 1,
+              "pred": 1,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "тикагрелор",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "тикагрелор",
+              "pred": "тикагрелор",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 90,
+              "pred": 90,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": 2,
+              "pred": 2,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "триплексам",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "триплексам",
+              "pred": "триплексам",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": 1,
+              "pred": 1,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "anamnesis_id": "d6f917ea-8512-5147-a28e-f538147aff7d",
+      "field": "Лекарственные препараты",
+      "reason": "medications_mismatch",
+      "medication_accuracy": 0.833333,
+      "row_score": 0.833333,
+      "name_precision": 0.833333,
+      "name_recall": 0.833333,
+      "missed_names": [
+        "аск"
+      ],
+      "extra_names": [
+        "аскорбат"
+      ],
+      "per_med": [
+        {
+          "препарат": "аск",
+          "found": false,
+          "score": 0.0,
+          "matches": {
+            "название": {
+              "gold": "аск",
+              "pred": null,
+              "match": false
+            },
+            "дозировка_мг": {
+              "gold": 100,
+              "pred": null,
+              "match": false
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": false
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": false
+            }
+          }
+        },
+        {
+          "препарат": "аторвастатин",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "аторвастатин",
+              "pred": "аторвастатин",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 80,
+              "pred": 80,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "бисопролол",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "бисопролол",
+              "pred": "бисопролол",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 5,
+              "pred": 5,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "доксазозин",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "доксазозин",
+              "pred": "доксазозин",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 4,
+              "pred": 4,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "тикагрелор",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "тикагрелор",
+              "pred": "тикагрелор",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 90,
+              "pred": 90,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": 2,
+              "pred": 2,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "триплексам",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "триплексам",
+              "pred": "триплексам",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "anamnesis_id": "9437a6fd-b91c-5644-88dc-05b301532583",
+      "field": "Лекарственные препараты",
+      "reason": "medications_mismatch",
+      "medication_accuracy": 0.916667,
+      "row_score": 0.916667,
+      "name_precision": 1.0,
+      "name_recall": 1.0,
+      "missed_names": [],
+      "extra_names": [],
+      "per_med": [
+        {
+          "препарат": "аск",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "аск",
+              "pred": "аск",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 100,
+              "pred": 100,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "аторвастатин",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "аторвастатин",
+              "pred": "аторвастатин",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 80,
+              "pred": 80,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "бисопролол",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "бисопролол",
+              "pred": "бисопролол",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 5,
+              "pred": 5,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": 0.25,
+              "pred": 0.25,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "зофеноприл",
+          "found": true,
+          "score": 0.5,
+          "matches": {
+            "название": {
+              "gold": "зофеноприл",
+              "pred": "зофеноприл",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 7.5,
+              "pred": null,
+              "match": false
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": 1,
+              "match": false
+            },
+            "количество_таблеток_в_день": {
+              "gold": 0.25,
+              "pred": 0.25,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "клопидогрел",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "клопидогрел",
+              "pred": "клопидогрел",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 75,
+              "pred": 75,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "спиронолактон",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "спиронолактон",
+              "pred": "спиронолактон",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 25,
+              "pred": 25,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "anamnesis_id": "2a835dad-7c5c-5935-92b1-ce11d54069ad",
+      "field": "Лекарственные препараты",
+      "reason": "medications_mismatch",
+      "medication_accuracy": 0.916667,
+      "row_score": 0.916667,
+      "name_precision": 1.0,
+      "name_recall": 1.0,
+      "missed_names": [],
+      "extra_names": [],
+      "per_med": [
+        {
+          "препарат": "аск",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "аск",
+              "pred": "аск",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 100,
+              "pred": 100,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "аторвастатин",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "аторвастатин",
+              "pred": "аторвастатин",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 80,
+              "pred": 80,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "бисопролол",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "бисопролол",
+              "pred": "бисопролол",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 5,
+              "pred": 5,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": 0.25,
+              "pred": 0.25,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "зофеноприл",
+          "found": true,
+          "score": 0.5,
+          "matches": {
+            "название": {
+              "gold": "зофеноприл",
+              "pred": "зофеноприл",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 7.5,
+              "pred": null,
+              "match": false
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": 1,
+              "match": false
+            },
+            "количество_таблеток_в_день": {
+              "gold": 0.25,
+              "pred": 0.25,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "клопидогрел",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "клопидогрел",
+              "pred": "клопидогрел",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 75,
+              "pred": 75,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "спиронолактон",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "спиронолактон",
+              "pred": "спиронолактон",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 25,
+              "pred": 25,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "anamnesis_id": "5839933f-9298-5f92-b4e7-51f505de25a5",
+      "field": "Лекарственные препараты",
+      "reason": "medications_mismatch",
+      "medication_accuracy": 0.875,
+      "row_score": 0.875,
+      "name_precision": 1.0,
+      "name_recall": 1.0,
+      "missed_names": [],
+      "extra_names": [],
+      "per_med": [
+        {
+          "препарат": "аск",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "аск",
+              "pred": "аск",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 75,
+              "pred": 75,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "бисопролол",
+          "found": true,
+          "score": 0.75,
+          "matches": {
+            "название": {
+              "gold": "бисопролол",
+              "pred": "бисопролол",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 1.25,
+              "pred": 1.25,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": 1,
+              "pred": null,
+              "match": false
+            },
+            "количество_таблеток_в_день": {
+              "gold": 0.5,
+              "pred": 0.5,
+              "match": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "anamnesis_id": "1a9a9434-986a-532e-b9f8-0c036e2ecd61",
+      "field": "Лекарственные препараты",
+      "reason": "medications_mismatch",
+      "medication_accuracy": 0.964286,
+      "row_score": 0.964286,
+      "name_precision": 1.0,
+      "name_recall": 1.0,
+      "missed_names": [],
+      "extra_names": [],
+      "per_med": [
+        {
+          "препарат": "аск",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "аск",
+              "pred": "аск",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 75,
+              "pred": 75,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "аторвастатин",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "аторвастатин",
+              "pred": "аторвастатин",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 40,
+              "pred": 40,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": 2,
+              "pred": 2,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "глюкофаж лонг",
+          "found": true,
+          "score": 0.75,
+          "matches": {
+            "название": {
+              "gold": "глюкофаж лонг",
+              "pred": "глюкофаж лонг",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 1000,
+              "pred": 1000,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": 1,
+              "pred": null,
+              "match": false
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "леркамен",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "леркамен",
+              "pred": "леркамен",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 10,
+              "pred": 10,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "престилол",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "престилол",
+              "pred": "престилол",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "тикагрелор",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "тикагрелор",
+              "pred": "тикагрелор",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 90,
+              "pred": 90,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": 2,
+              "pred": 2,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "эзетимиб",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "эзетимиб",
+              "pred": "эзетимиб",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 10,
+              "pred": 10,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "anamnesis_id": "656640e8-104b-5435-bbe2-b427ca2f60a1",
+      "field": "Лекарственные препараты",
+      "reason": "medications_mismatch",
+      "medication_accuracy": 0.833333,
+      "row_score": 0.833333,
+      "name_precision": 0.888889,
+      "name_recall": 0.888889,
+      "missed_names": [
+        "тикагрелор"
+      ],
+      "extra_names": [
+        "бриллиант"
+      ],
+      "per_med": [
+        {
+          "препарат": "аск",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "аск",
+              "pred": "аск",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 75,
+              "pred": 75,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "аторвастатин",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "аторвастатин",
+              "pred": "аторвастатин",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 40,
+              "pred": 40,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": 2,
+              "pred": 2,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "глюкофаж лонг",
+          "found": true,
+          "score": 0.75,
+          "matches": {
+            "название": {
+              "gold": "глюкофаж лонг",
+              "pred": "глюкофаж лонг",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 1000,
+              "pred": 1000,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": 1,
+              "pred": null,
+              "match": false
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "диувер",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "диувер",
+              "pred": "диувер",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 5,
+              "pred": 5,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "леркамен",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "леркамен",
+              "pred": "леркамен",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 10,
+              "pred": 10,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "престилол",
+          "found": true,
+          "score": 0.75,
+          "matches": {
+            "название": {
+              "gold": "престилол",
+              "pred": "престилол",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": 2,
+              "match": false
+            }
+          }
+        },
+        {
+          "препарат": "тикагрелор",
+          "found": false,
+          "score": 0.0,
+          "matches": {
+            "название": {
+              "gold": "тикагрелор",
+              "pred": null,
+              "match": false
+            },
+            "дозировка_мг": {
+              "gold": 90,
+              "pred": null,
+              "match": false
+            },
+            "кратность_приема_в_день": {
+              "gold": 2,
+              "pred": null,
+              "match": false
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": false
+            }
+          }
+        },
+        {
+          "препарат": "форсига",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "форсига",
+              "pred": "форсига",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 10,
+              "pred": 10,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "эзетимиб",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "эзетимиб",
+              "pred": "эзетимиб",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 10,
+              "pred": 10,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "anamnesis_id": "8601803d-67e4-5565-9a84-4315eb03b9ef",
+      "field": "Лекарственные препараты",
+      "reason": "medications_mismatch",
+      "medication_accuracy": 0.416667,
+      "row_score": 0.416667,
+      "name_precision": 0.666667,
+      "name_recall": 0.666667,
+      "missed_names": [
+        "аск",
+        "тикагрелор"
+      ],
+      "extra_names": [
+        "аскорбат",
+        "брислинта"
+      ],
+      "per_med": [
+        {
+          "препарат": "аск",
+          "found": false,
+          "score": 0.0,
+          "matches": {
+            "название": {
+              "gold": "аск",
+              "pred": null,
+              "match": false
+            },
+            "дозировка_мг": {
+              "gold": 100,
+              "pred": null,
+              "match": false
+            },
+            "кратность_приема_в_день": {
+              "gold": 0.5,
+              "pred": null,
+              "match": false
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": false
+            }
+          }
+        },
+        {
+          "препарат": "аторвастатин",
+          "found": true,
+          "score": 0.75,
+          "matches": {
+            "название": {
+              "gold": "аторвастатин",
+              "pred": "аторвастатин",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 80,
+              "pred": 80,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": 0.5,
+              "pred": 1,
+              "match": false
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "бисопролол",
+          "found": true,
+          "score": 0.5,
+          "matches": {
+            "название": {
+              "gold": "бисопролол",
+              "pred": "бисопролол",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 2.5,
+              "pred": 2.5,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": 0.5,
+              "pred": 1,
+              "match": false
+            },
+            "количество_таблеток_в_день": {
+              "gold": 0.25,
+              "pred": 0.5,
+              "match": false
+            }
+          }
+        },
+        {
+          "препарат": "периндоприл",
+          "found": true,
+          "score": 0.5,
+          "matches": {
+            "название": {
+              "gold": "периндоприл",
+              "pred": "периндоприл",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 4,
+              "pred": 4,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": 0.5,
+              "pred": 1,
+              "match": false
+            },
+            "количество_таблеток_в_день": {
+              "gold": 0.25,
+              "pred": 0.5,
+              "match": false
+            }
+          }
+        },
+        {
+          "препарат": "спиронолактон",
+          "found": true,
+          "score": 0.75,
+          "matches": {
+            "название": {
+              "gold": "спиронолактон",
+              "pred": "спиронолактон",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 25,
+              "pred": 25,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": 0.5,
+              "pred": null,
+              "match": false
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "тикагрелор",
+          "found": false,
+          "score": 0.0,
+          "matches": {
+            "название": {
+              "gold": "тикагрелор",
+              "pred": null,
+              "match": false
+            },
+            "дозировка_мг": {
+              "gold": 90,
+              "pred": null,
+              "match": false
+            },
+            "кратность_приема_в_день": {
+              "gold": 0.5,
+              "pred": null,
+              "match": false
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "anamnesis_id": "4725d3f5-ad9e-5932-b1c4-24c4216d4aa9",
+      "field": "Лекарственные препараты",
+      "reason": "medications_mismatch",
+      "medication_accuracy": 0.65,
+      "row_score": 0.65,
+      "name_precision": 0.8,
+      "name_recall": 0.8,
+      "missed_names": [
+        "аск"
+      ],
+      "extra_names": [
+        "ацилсалициловая кислота"
+      ],
+      "per_med": [
+        {
+          "препарат": "аск",
+          "found": false,
+          "score": 0.0,
+          "matches": {
+            "название": {
+              "gold": "аск",
+              "pred": null,
+              "match": false
+            },
+            "дозировка_мг": {
+              "gold": 75,
+              "pred": null,
+              "match": false
+            },
+            "кратность_приема_в_день": {
+              "gold": 1,
+              "pred": null,
+              "match": false
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": false
+            }
+          }
+        },
+        {
+          "препарат": "аторвастатин",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "аторвастатин",
+              "pred": "аторвастатин",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 80,
+              "pred": 80,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": 1,
+              "pred": 1,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "бисопролол",
+          "found": true,
+          "score": 0.75,
+          "matches": {
+            "название": {
+              "gold": "бисопролол",
+              "pred": "бисопролол",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 2.5,
+              "pred": 2.5,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": 1,
+              "pred": null,
+              "match": false
+            },
+            "количество_таблеток_в_день": {
+              "gold": 0.25,
+              "pred": 0.25,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "периндоприл",
+          "found": true,
+          "score": 0.75,
+          "matches": {
+            "название": {
+              "gold": "периндоприл",
+              "pred": "периндоприл",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 4,
+              "pred": 4,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": 1,
+              "pred": null,
+              "match": false
+            },
+            "количество_таблеток_в_день": {
+              "gold": 0.5,
+              "pred": 0.5,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "спиронолактон",
+          "found": true,
+          "score": 0.75,
+          "matches": {
+            "название": {
+              "gold": "спиронолактон",
+              "pred": "спиронолактон",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 25,
+              "pred": 25,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": 1,
+              "pred": 1,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": 1,
+              "pred": null,
+              "match": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "anamnesis_id": "af2727c6-ba1f-528f-8e4f-74642948ab32",
+      "field": "Лекарственные препараты",
+      "reason": "medications_mismatch",
+      "medication_accuracy": 0.45,
+      "row_score": 0.45,
+      "name_precision": 0.8,
+      "name_recall": 0.8,
+      "missed_names": [
+        "аск"
+      ],
+      "extra_names": [
+        "аспирин"
+      ],
+      "per_med": [
+        {
+          "препарат": "аск",
+          "found": false,
+          "score": 0.0,
+          "matches": {
+            "название": {
+              "gold": "аск",
+              "pred": null,
+              "match": false
+            },
+            "дозировка_мг": {
+              "gold": 75,
+              "pred": null,
+              "match": false
+            },
+            "кратность_приема_в_день": {
+              "gold": 1,
+              "pred": null,
+              "match": false
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": false
+            }
+          }
+        },
+        {
+          "препарат": "аторвастатин",
+          "found": true,
+          "score": 0.5,
+          "matches": {
+            "название": {
+              "gold": "аторвастатин",
+              "pred": "аторвастатин",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 40,
+              "pred": 20,
+              "match": false
+            },
+            "кратность_приема_в_день": {
+              "gold": 1,
+              "pred": null,
+              "match": false
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "бисопролол",
+          "found": true,
+          "score": 0.5,
+          "matches": {
+            "название": {
+              "gold": "бисопролол",
+              "pred": "бисопролол",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": null,
+              "pred": 2.5,
+              "match": false
+            },
+            "кратность_приема_в_день": {
+              "gold": 1,
+              "pred": null,
+              "match": false
+            },
+            "количество_таблеток_в_день": {
+              "gold": 0.5,
+              "pred": 0.5,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "периндоприл",
+          "found": true,
+          "score": 0.5,
+          "matches": {
+            "название": {
+              "gold": "периндоприл",
+              "pred": "периндоприл",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 4,
+              "pred": 4,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": 1,
+              "pred": 0.5,
+              "match": false
+            },
+            "количество_таблеток_в_день": {
+              "gold": 0.5,
+              "pred": null,
+              "match": false
+            }
+          }
+        },
+        {
+          "препарат": "спиронолактон",
+          "found": true,
+          "score": 0.75,
+          "matches": {
+            "название": {
+              "gold": "спиронолактон",
+              "pred": "спиронолактон",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 25,
+              "pred": 25,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": 1,
+              "pred": 1,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": 1,
+              "pred": null,
+              "match": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "anamnesis_id": "e7c4c8e9-c9af-5a37-a4ae-8824028c998c",
+      "field": "Лекарственные препараты",
+      "reason": "medications_mismatch",
+      "medication_accuracy": 0.8,
+      "row_score": 0.8,
+      "name_precision": 1.0,
+      "name_recall": 0.8,
+      "missed_names": [
+        "амлодипин"
+      ],
+      "extra_names": [],
+      "per_med": [
+        {
+          "препарат": "амлодипин",
+          "found": false,
+          "score": 0.0,
+          "matches": {
+            "название": {
+              "gold": "амлодипин",
+              "pred": null,
+              "match": false
+            },
+            "дозировка_мг": {
+              "gold": 5,
+              "pred": null,
+              "match": false
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": false
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": false
+            }
+          }
+        },
+        {
+          "препарат": "аск",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "аск",
+              "pred": "аск",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 75,
+              "pred": 75,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "аторвастатин",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "аторвастатин",
+              "pred": "аторвастатин",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 80,
+              "pred": 80,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "периндоприл",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "периндоприл",
+              "pred": "периндоприл",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 4,
+              "pred": 4,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": 1,
+              "pred": 1,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": 1,
+              "pred": 1,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "тикагрелор",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "тикагрелор",
+              "pred": "тикагрелор",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 90,
+              "pred": 90,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "anamnesis_id": "7a95819e-0b34-5533-aac9-0cd1d25f3c86",
+      "field": "Лекарственные препараты",
+      "reason": "medications_mismatch",
+      "medication_accuracy": 0.833333,
+      "row_score": 0.833333,
+      "name_precision": 0.833333,
+      "name_recall": 0.833333,
+      "missed_names": [
+        "тикагрелор"
+      ],
+      "extra_names": [
+        "брислинта"
+      ],
+      "per_med": [
+        {
+          "препарат": "аск",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "аск",
+              "pred": "аск",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 75,
+              "pred": 75,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "аторвастатин",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "аторвастатин",
+              "pred": "аторвастатин",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 80,
+              "pred": 80,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "бисопролол",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "бисопролол",
+              "pred": "бисопролол",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "периндоприл",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "периндоприл",
+              "pred": "периндоприл",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 4,
+              "pred": 4,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "спиронолактон",
+          "found": true,
+          "score": 1.0,
+          "matches": {
+            "название": {
+              "gold": "спиронолактон",
+              "pred": "спиронолактон",
+              "match": true
+            },
+            "дозировка_мг": {
+              "gold": 25,
+              "pred": 25,
+              "match": true
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            }
+          }
+        },
+        {
+          "препарат": "тикагрелор",
+          "found": false,
+          "score": 0.0,
+          "matches": {
+            "название": {
+              "gold": "тикагрелор",
+              "pred": null,
+              "match": false
+            },
+            "дозировка_мг": {
+              "gold": 90,
+              "pred": null,
+              "match": false
+            },
+            "кратность_приема_в_день": {
+              "gold": 2,
+              "pred": null,
+              "match": false
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "anamnesis_id": "427e2ba7-f10f-5f3f-a9bf-2a7863c4f565",
+      "field": "Лекарственные препараты",
+      "reason": "medications_mismatch",
+      "medication_accuracy": 0.0,
+      "row_score": 0.0,
+      "name_precision": 0.0,
+      "name_recall": 0.0,
+      "missed_names": [
+        "форсига"
+      ],
+      "extra_names": [
+        "форсигу"
+      ],
+      "per_med": [
+        {
+          "препарат": "форсига",
+          "found": false,
+          "score": 0.0,
+          "matches": {
+            "название": {
+              "gold": "форсига",
+              "pred": null,
+              "match": false
+            },
+            "дозировка_мг": {
+              "gold": null,
+              "pred": null,
+              "match": false
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": false
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "anamnesis_id": "6a97158e-6230-5b4c-ab7f-1791a2a24942",
+      "field": "Лекарственные препараты",
+      "reason": "medications_mismatch",
+      "medication_accuracy": 0.0,
+      "row_score": 0.0,
+      "name_precision": 0.0,
+      "name_recall": 0.0,
+      "missed_names": [
+        "форсига"
+      ],
+      "extra_names": [
+        "аспирин",
+        "форсигу"
+      ],
+      "per_med": [
+        {
+          "препарат": "форсига",
+          "found": false,
+          "score": 0.0,
+          "matches": {
+            "название": {
+              "gold": "форсига",
+              "pred": null,
+              "match": false
+            },
+            "дозировка_мг": {
+              "gold": null,
+              "pred": null,
+              "match": false
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": false
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "anamnesis_id": "9eb12576-514f-5261-b693-9dd610b7227e",
+      "field": "Лекарственные препараты",
+      "reason": "medications_mismatch",
+      "medication_accuracy": 0.0,
+      "row_score": 0.0,
+      "name_precision": 0.0,
+      "name_recall": 0.0,
+      "missed_names": [
+        "форсига"
+      ],
+      "extra_names": [
+        "аск",
+        "форсигу"
+      ],
+      "per_med": [
+        {
+          "препарат": "форсига",
+          "found": false,
+          "score": 0.0,
+          "matches": {
+            "название": {
+              "gold": "форсига",
+              "pred": null,
+              "match": false
+            },
+            "дозировка_мг": {
+              "gold": null,
+              "pred": null,
+              "match": false
+            },
+            "кратность_приема_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": false
+            },
+            "количество_таблеток_в_день": {
+              "gold": null,
+              "pred": null,
+              "match": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "anamnesis_id": "b6d5a3b5-d7d8-5171-840c-ec5406562fcd",
+      "field": "Туберкулез",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "748508df-b184-5b05-9d0b-c79280e18f8e",
+      "field": "Туберкулез",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "c6ee1c26-84a3-5a32-9a66-fa60165bc8e5",
+      "field": "Туберкулез",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "b6d5a3b5-d7d8-5171-840c-ec5406562fcd",
+      "field": "Описторхоз",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "748508df-b184-5b05-9d0b-c79280e18f8e",
+      "field": "Описторхоз",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "c6ee1c26-84a3-5a32-9a66-fa60165bc8e5",
+      "field": "Описторхоз",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "b6d5a3b5-d7d8-5171-840c-ec5406562fcd",
+      "field": "Вирусные гепатиты",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "748508df-b184-5b05-9d0b-c79280e18f8e",
+      "field": "Вирусные гепатиты",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "c6ee1c26-84a3-5a32-9a66-fa60165bc8e5",
+      "field": "Вирусные гепатиты",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "17801e6b-159d-51e9-90aa-7b7c7e5e589b",
+      "field": "Язвенная болезнь желудка",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "a7079d4e-1b25-5f86-8c38-05cdf2f6dd32",
+      "field": "Язвенная болезнь желудка",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "d6f917ea-8512-5147-a28e-f538147aff7d",
+      "field": "Язвенная болезнь желудка",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "1a9a9434-986a-532e-b9f8-0c036e2ecd61",
+      "field": "Язвенная болезнь желудка",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "7a95819e-0b34-5533-aac9-0cd1d25f3c86",
+      "field": "Язвенная болезнь желудка",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "d6f917ea-8512-5147-a28e-f538147aff7d",
+      "field": "Хроническая болезнь почек",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "2a835dad-7c5c-5935-92b1-ce11d54069ad",
+      "field": "Хроническая болезнь почек",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "8bd1ef8e-362b-54b7-af04-b5a42ee52517",
+      "field": "Хроническая болезнь почек",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "1a9a9434-986a-532e-b9f8-0c036e2ecd61",
+      "field": "Хроническая болезнь почек",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "7a95819e-0b34-5533-aac9-0cd1d25f3c86",
+      "field": "Хроническая болезнь почек",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "9eb12576-514f-5261-b693-9dd610b7227e",
+      "field": "Хроническая болезнь почек",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "17801e6b-159d-51e9-90aa-7b7c7e5e589b",
+      "field": "Фибрилляция предсердий",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "a7079d4e-1b25-5f86-8c38-05cdf2f6dd32",
+      "field": "Фибрилляция предсердий",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "d6f917ea-8512-5147-a28e-f538147aff7d",
+      "field": "Фибрилляция предсердий",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "2a835dad-7c5c-5935-92b1-ce11d54069ad",
+      "field": "Фибрилляция предсердий",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "8bd1ef8e-362b-54b7-af04-b5a42ee52517",
+      "field": "Фибрилляция предсердий",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "e7c4c8e9-c9af-5a37-a4ae-8824028c998c",
+      "field": "Фибрилляция предсердий",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "6a97158e-6230-5b4c-ab7f-1791a2a24942",
+      "field": "Фибрилляция предсердий",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "9eb12576-514f-5261-b693-9dd610b7227e",
+      "field": "Фибрилляция предсердий",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "17801e6b-159d-51e9-90aa-7b7c7e5e589b",
+      "field": "Хроническая сердечная недостаточность",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "a7079d4e-1b25-5f86-8c38-05cdf2f6dd32",
+      "field": "Хроническая сердечная недостаточность",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "d6f917ea-8512-5147-a28e-f538147aff7d",
+      "field": "Хроническая сердечная недостаточность",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "2a835dad-7c5c-5935-92b1-ce11d54069ad",
+      "field": "Хроническая сердечная недостаточность",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "8bd1ef8e-362b-54b7-af04-b5a42ee52517",
+      "field": "Хроническая сердечная недостаточность",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "e7c4c8e9-c9af-5a37-a4ae-8824028c998c",
+      "field": "Хроническая сердечная недостаточность",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "33f33324-f534-53b2-8f40-96a842693730",
+      "field": "Хроническая сердечная недостаточность",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "6a97158e-6230-5b4c-ab7f-1791a2a24942",
+      "field": "Хроническая сердечная недостаточность",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "9eb12576-514f-5261-b693-9dd610b7227e",
+      "field": "Хроническая сердечная недостаточность",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "17801e6b-159d-51e9-90aa-7b7c7e5e589b",
+      "field": "Заболевания щитовидной железы",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "a7079d4e-1b25-5f86-8c38-05cdf2f6dd32",
+      "field": "Заболевания щитовидной железы",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "17801e6b-159d-51e9-90aa-7b7c7e5e589b",
+      "field": "Онкологические заболевания",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "a7079d4e-1b25-5f86-8c38-05cdf2f6dd32",
+      "field": "Онкологические заболевания",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "d6f917ea-8512-5147-a28e-f538147aff7d",
+      "field": "Онкологические заболевания",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "9437a6fd-b91c-5644-88dc-05b301532583",
+      "field": "Онкологические заболевания",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "2a835dad-7c5c-5935-92b1-ce11d54069ad",
+      "field": "Онкологические заболевания",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "8bd1ef8e-362b-54b7-af04-b5a42ee52517",
+      "field": "Онкологические заболевания",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "e7c4c8e9-c9af-5a37-a4ae-8824028c998c",
+      "field": "Онкологические заболевания",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "a7079d4e-1b25-5f86-8c38-05cdf2f6dd32",
+      "field": "Новая коронавирусная инфекция",
+      "reason": "value_mismatch",
+      "gold": true,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "d6f917ea-8512-5147-a28e-f538147aff7d",
+      "field": "Новая коронавирусная инфекция",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "1a9a9434-986a-532e-b9f8-0c036e2ecd61",
+      "field": "Новая коронавирусная инфекция",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "e7c4c8e9-c9af-5a37-a4ae-8824028c998c",
+      "field": "Новая коронавирусная инфекция",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "33f33324-f534-53b2-8f40-96a842693730",
+      "field": "Новая коронавирусная инфекция",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "7a95819e-0b34-5533-aac9-0cd1d25f3c86",
+      "field": "Новая коронавирусная инфекция",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "427e2ba7-f10f-5f3f-a9bf-2a7863c4f565",
+      "field": "Новая коронавирусная инфекция",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "6a97158e-6230-5b4c-ab7f-1791a2a24942",
+      "field": "Новая коронавирусная инфекция",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "12e8dd90-5b7f-5eae-8373-0f54b575fe92",
+      "field": "Сахарный диабет",
+      "reason": "value_mismatch",
+      "gold": true,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "17801e6b-159d-51e9-90aa-7b7c7e5e589b",
+      "field": "Вакцинация от COVID-19",
+      "reason": "value_mismatch",
+      "gold": 0,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "a7079d4e-1b25-5f86-8c38-05cdf2f6dd32",
+      "field": "Вакцинация от COVID-19",
+      "reason": "value_mismatch",
+      "gold": 0,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "9437a6fd-b91c-5644-88dc-05b301532583",
+      "field": "Вакцинация от COVID-19",
+      "reason": "value_mismatch",
+      "gold": 1,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "2a835dad-7c5c-5935-92b1-ce11d54069ad",
+      "field": "Вакцинация от COVID-19",
+      "reason": "value_mismatch",
+      "gold": 1,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "e7c4c8e9-c9af-5a37-a4ae-8824028c998c",
+      "field": "Вакцинация от COVID-19",
+      "reason": "value_mismatch",
+      "gold": 1,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "33f33324-f534-53b2-8f40-96a842693730",
+      "field": "Вакцинация от COVID-19",
+      "reason": "value_mismatch",
+      "gold": 2,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "12e8dd90-5b7f-5eae-8373-0f54b575fe92",
+      "field": "Вакцинация от COVID-19",
+      "reason": "value_mismatch",
+      "gold": 0,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "427e2ba7-f10f-5f3f-a9bf-2a7863c4f565",
+      "field": "Вакцинация от COVID-19",
+      "reason": "value_mismatch",
+      "gold": 0,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "6a97158e-6230-5b4c-ab7f-1791a2a24942",
+      "field": "Вакцинация от COVID-19",
+      "reason": "value_mismatch",
+      "gold": 0,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "8bd1ef8e-362b-54b7-af04-b5a42ee52517",
+      "field": "Класс ТФН",
+      "reason": "value_mismatch",
+      "gold": "2 ступень двигательной активности",
+      "pred": null
+    },
+    {
+      "anamnesis_id": "382260c5-a0e2-5258-ae48-164cb21483f2",
+      "field": "Этажи при ТФН",
+      "reason": "value_mismatch",
+      "gold": 2,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "9437a6fd-b91c-5644-88dc-05b301532583",
+      "field": "Этажи при ТФН",
+      "reason": "value_mismatch",
+      "gold": 2,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "2a835dad-7c5c-5935-92b1-ce11d54069ad",
+      "field": "Этажи при ТФН",
+      "reason": "value_mismatch",
+      "gold": 2,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "d6f917ea-8512-5147-a28e-f538147aff7d",
+      "field": "Целевое АД достигнуто",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "1a9a9434-986a-532e-b9f8-0c036e2ecd61",
+      "field": "Целевое АД достигнуто",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "656640e8-104b-5435-bbe2-b427ca2f60a1",
+      "field": "Целевое АД достигнуто",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "7a95819e-0b34-5533-aac9-0cd1d25f3c86",
+      "field": "Целевое АД достигнуто",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "12e8dd90-5b7f-5eae-8373-0f54b575fe92",
+      "field": "Целевое АД достигнуто",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "427e2ba7-f10f-5f3f-a9bf-2a7863c4f565",
+      "field": "Целевое АД достигнуто",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "6a97158e-6230-5b4c-ab7f-1791a2a24942",
+      "field": "Целевое АД достигнуто",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "9eb12576-514f-5261-b693-9dd610b7227e",
+      "field": "Целевое АД достигнуто",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "17801e6b-159d-51e9-90aa-7b7c7e5e589b",
+      "field": "Наследственный анамнез без особенностей",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "a7079d4e-1b25-5f86-8c38-05cdf2f6dd32",
+      "field": "Наследственный анамнез без особенностей",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "8bd1ef8e-362b-54b7-af04-b5a42ee52517",
+      "field": "Наследственный анамнез без особенностей",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "e7c4c8e9-c9af-5a37-a4ae-8824028c998c",
+      "field": "Наследственный анамнез без особенностей",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "33f33324-f534-53b2-8f40-96a842693730",
+      "field": "Наследственный анамнез без особенностей",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "7a95819e-0b34-5533-aac9-0cd1d25f3c86",
+      "field": "Наследственный анамнез без особенностей",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "17801e6b-159d-51e9-90aa-7b7c7e5e589b",
+      "field": "Наследственный анамнез не указывает",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "a7079d4e-1b25-5f86-8c38-05cdf2f6dd32",
+      "field": "Наследственный анамнез не указывает",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "8bd1ef8e-362b-54b7-af04-b5a42ee52517",
+      "field": "Наследственный анамнез не указывает",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "8601803d-67e4-5565-9a84-4315eb03b9ef",
+      "field": "Наследственный анамнез не указывает",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "e7c4c8e9-c9af-5a37-a4ae-8824028c998c",
+      "field": "Наследственный анамнез не указывает",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "33f33324-f534-53b2-8f40-96a842693730",
+      "field": "Наследственный анамнез не указывает",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "12e8dd90-5b7f-5eae-8373-0f54b575fe92",
+      "field": "Наследственный анамнез не указывает",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "427e2ba7-f10f-5f3f-a9bf-2a7863c4f565",
+      "field": "Наследственный анамнез не указывает",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "6a97158e-6230-5b4c-ab7f-1791a2a24942",
+      "field": "Наследственный анамнез не указывает",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "17801e6b-159d-51e9-90aa-7b7c7e5e589b",
+      "field": "Наследственность отягощена по ИБС",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "a7079d4e-1b25-5f86-8c38-05cdf2f6dd32",
+      "field": "Наследственность отягощена по ИБС",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "9437a6fd-b91c-5644-88dc-05b301532583",
+      "field": "Наследственность отягощена по ИБС",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "e7c4c8e9-c9af-5a37-a4ae-8824028c998c",
+      "field": "Наследственность отягощена по ИБС",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "17801e6b-159d-51e9-90aa-7b7c7e5e589b",
+      "field": "Наследственность отягощена по АГ",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "a7079d4e-1b25-5f86-8c38-05cdf2f6dd32",
+      "field": "Наследственность отягощена по АГ",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "e7c4c8e9-c9af-5a37-a4ae-8824028c998c",
+      "field": "Наследственность отягощена по АГ",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "33f33324-f534-53b2-8f40-96a842693730",
+      "field": "Наследственность отягощена по АГ",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "de4d69f8-bcbc-5b50-8d08-1ef9760883c0",
+      "field": "Наследственность отягощена по АГ",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "9eb12576-514f-5261-b693-9dd610b7227e",
+      "field": "Наследственность отягощена по АГ",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "17801e6b-159d-51e9-90aa-7b7c7e5e589b",
+      "field": "Наследственность отягощена по онкологическим заболеваниям",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "a7079d4e-1b25-5f86-8c38-05cdf2f6dd32",
+      "field": "Наследственность отягощена по онкологическим заболеваниям",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "9437a6fd-b91c-5644-88dc-05b301532583",
+      "field": "Наследственность отягощена по онкологическим заболеваниям",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "e7c4c8e9-c9af-5a37-a4ae-8824028c998c",
+      "field": "Наследственность отягощена по онкологическим заболеваниям",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "33f33324-f534-53b2-8f40-96a842693730",
+      "field": "АГ у близких родственников",
+      "reason": "value_mismatch",
+      "gold": true,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "de4d69f8-bcbc-5b50-8d08-1ef9760883c0",
+      "field": "АГ у близких родственников",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "17801e6b-159d-51e9-90aa-7b7c7e5e589b",
+      "field": "Сахарный диабет у близких родственников",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "a7079d4e-1b25-5f86-8c38-05cdf2f6dd32",
+      "field": "Сахарный диабет у близких родственников",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "17801e6b-159d-51e9-90aa-7b7c7e5e589b",
+      "field": "Заболевания щитовидной железы у близких родственников",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "a7079d4e-1b25-5f86-8c38-05cdf2f6dd32",
+      "field": "Заболевания щитовидной железы у близких родственников",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "17801e6b-159d-51e9-90aa-7b7c7e5e589b",
+      "field": "Онкологические заболевания у близких родственников",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "9437a6fd-b91c-5644-88dc-05b301532583",
+      "field": "Онкологические заболевания у близких родственников",
+      "reason": "value_mismatch",
+      "gold": true,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "2a835dad-7c5c-5935-92b1-ce11d54069ad",
+      "field": "Онкологические заболевания у близких родственников",
+      "reason": "value_mismatch",
+      "gold": true,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "2a835dad-7c5c-5935-92b1-ce11d54069ad",
+      "field": "Курение",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "a7079d4e-1b25-5f86-8c38-05cdf2f6dd32",
+      "field": "Боли в грудной клетке",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "9eb12576-514f-5261-b693-9dd610b7227e",
+      "field": "Боли в грудной клетке",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "a7079d4e-1b25-5f86-8c38-05cdf2f6dd32",
+      "field": "Одышка",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "382260c5-a0e2-5258-ae48-164cb21483f2",
+      "field": "Одышка",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "8bd1ef8e-362b-54b7-af04-b5a42ee52517",
+      "field": "Одышка",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "427e2ba7-f10f-5f3f-a9bf-2a7863c4f565",
+      "field": "Одышка",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "17801e6b-159d-51e9-90aa-7b7c7e5e589b",
+      "field": "Перебои в работе сердца",
+      "reason": "value_mismatch",
+      "gold": true,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "a7079d4e-1b25-5f86-8c38-05cdf2f6dd32",
+      "field": "Перебои в работе сердца",
+      "reason": "value_mismatch",
+      "gold": true,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "382260c5-a0e2-5258-ae48-164cb21483f2",
+      "field": "Перебои в работе сердца",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "9437a6fd-b91c-5644-88dc-05b301532583",
+      "field": "Перебои в работе сердца",
+      "reason": "value_mismatch",
+      "gold": true,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "2a835dad-7c5c-5935-92b1-ce11d54069ad",
+      "field": "Перебои в работе сердца",
+      "reason": "value_mismatch",
+      "gold": true,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "8bd1ef8e-362b-54b7-af04-b5a42ee52517",
+      "field": "Перебои в работе сердца",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "33f33324-f534-53b2-8f40-96a842693730",
+      "field": "Перебои в работе сердца",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "427e2ba7-f10f-5f3f-a9bf-2a7863c4f565",
+      "field": "Перебои в работе сердца",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "35db0f35-0738-4d2c-b98f-b8b8c73cb8d7",
+      "field": "Повышение цифр АД",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "c5f9bcb1-6d31-4ec3-93aa-3d9e6a0e02a8",
+      "field": "Повышение цифр АД",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "283f770a-c8bb-5a79-af0a-b97e6a551faa",
+      "field": "Повышение цифр АД",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "a7079d4e-1b25-5f86-8c38-05cdf2f6dd32",
+      "field": "Повышение цифр АД",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "d6f917ea-8512-5147-a28e-f538147aff7d",
+      "field": "Повышение цифр АД",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "382260c5-a0e2-5258-ae48-164cb21483f2",
+      "field": "Повышение цифр АД",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "9437a6fd-b91c-5644-88dc-05b301532583",
+      "field": "Повышение цифр АД",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "8bd1ef8e-362b-54b7-af04-b5a42ee52517",
+      "field": "Повышение цифр АД",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "656640e8-104b-5435-bbe2-b427ca2f60a1",
+      "field": "Повышение цифр АД",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "8601803d-67e4-5565-9a84-4315eb03b9ef",
+      "field": "Повышение цифр АД",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "4725d3f5-ad9e-5932-b1c4-24c4216d4aa9",
+      "field": "Повышение цифр АД",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "af2727c6-ba1f-528f-8e4f-74642948ab32",
+      "field": "Повышение цифр АД",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "33f33324-f534-53b2-8f40-96a842693730",
+      "field": "Повышение цифр АД",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "7a95819e-0b34-5533-aac9-0cd1d25f3c86",
+      "field": "Повышение цифр АД",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "12e8dd90-5b7f-5eae-8373-0f54b575fe92",
+      "field": "Повышение цифр АД",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "427e2ba7-f10f-5f3f-a9bf-2a7863c4f565",
+      "field": "Повышение цифр АД",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "6a97158e-6230-5b4c-ab7f-1791a2a24942",
+      "field": "Повышение цифр АД",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "9eb12576-514f-5261-b693-9dd610b7227e",
+      "field": "Повышение цифр АД",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": true
+    },
+    {
+      "anamnesis_id": "17801e6b-159d-51e9-90aa-7b7c7e5e589b",
+      "field": "Отеки нижних конечностей",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "382260c5-a0e2-5258-ae48-164cb21483f2",
+      "field": "Отеки нижних конечностей",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "2a835dad-7c5c-5935-92b1-ce11d54069ad",
+      "field": "Отеки нижних конечностей",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "8bd1ef8e-362b-54b7-af04-b5a42ee52517",
+      "field": "Отеки нижних конечностей",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "1a9a9434-986a-532e-b9f8-0c036e2ecd61",
+      "field": "Отеки нижних конечностей",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "8601803d-67e4-5565-9a84-4315eb03b9ef",
+      "field": "Отеки нижних конечностей",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "33f33324-f534-53b2-8f40-96a842693730",
+      "field": "Отеки нижних конечностей",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "12e8dd90-5b7f-5eae-8373-0f54b575fe92",
+      "field": "Отеки нижних конечностей",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "427e2ba7-f10f-5f3f-a9bf-2a7863c4f565",
+      "field": "Отеки нижних конечностей",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "17801e6b-159d-51e9-90aa-7b7c7e5e589b",
+      "field": "Головокружение",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "a7079d4e-1b25-5f86-8c38-05cdf2f6dd32",
+      "field": "Головокружение",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "d6f917ea-8512-5147-a28e-f538147aff7d",
+      "field": "Головокружение",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "8601803d-67e4-5565-9a84-4315eb03b9ef",
+      "field": "Головокружение",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "33f33324-f534-53b2-8f40-96a842693730",
+      "field": "Головокружение",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "7a95819e-0b34-5533-aac9-0cd1d25f3c86",
+      "field": "Головокружение",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "12e8dd90-5b7f-5eae-8373-0f54b575fe92",
+      "field": "Головокружение",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "427e2ba7-f10f-5f3f-a9bf-2a7863c4f565",
+      "field": "Головокружение",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "6a97158e-6230-5b4c-ab7f-1791a2a24942",
+      "field": "Головокружение",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "283f770a-c8bb-5a79-af0a-b97e6a551faa",
+      "field": "Обморок",
+      "reason": "value_mismatch",
+      "gold": null,
+      "pred": false
+    },
+    {
+      "anamnesis_id": "a7079d4e-1b25-5f86-8c38-05cdf2f6dd32",
+      "field": "Обморок",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "d6f917ea-8512-5147-a28e-f538147aff7d",
+      "field": "Обморок",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "8601803d-67e4-5565-9a84-4315eb03b9ef",
+      "field": "Обморок",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "33f33324-f534-53b2-8f40-96a842693730",
+      "field": "Обморок",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "12e8dd90-5b7f-5eae-8373-0f54b575fe92",
+      "field": "Обморок",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "427e2ba7-f10f-5f3f-a9bf-2a7863c4f565",
+      "field": "Обморок",
+      "reason": "value_mismatch",
+      "gold": false,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "9eb12576-514f-5261-b693-9dd610b7227e",
+      "field": "ЛПВП",
+      "reason": "value_mismatch",
+      "gold": 0.68,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "9eb12576-514f-5261-b693-9dd610b7227e",
+      "field": "ТГ",
+      "reason": "value_mismatch",
+      "gold": 2.01,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "17801e6b-159d-51e9-90aa-7b7c7e5e589b",
+      "field": "Мочевая кислота",
+      "reason": "value_mismatch",
+      "gold": 619,
+      "pred": null
+    },
+    {
+      "anamnesis_id": "a7079d4e-1b25-5f86-8c38-05cdf2f6dd32",
+      "field": "Мочевая кислота",
+      "reason": "value_mismatch",
+      "gold": 619,
+      "pred": null
+    }
+  ]
+}

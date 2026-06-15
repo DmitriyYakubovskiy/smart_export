@@ -1,0 +1,6 @@
+@smart_export_HostAddress = http://localhost:5273
+
+GET {{smart_export_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
