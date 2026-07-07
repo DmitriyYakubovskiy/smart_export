@@ -28,14 +28,24 @@ Smart Export автоматизирует этот процесс: систем�
 Система построена как многокомпонентное приложение:
 
 Frontend — React + TypeScript;
+
 Backend — ASP.NET Core Web API;
+
 Database — PostgreSQL;
+
 LLM processing module — Python + локальная модель Qwen через LM Studio;
+
 Message broker — RabbitMQ;
+
 Object storage — MinIO;
+
 Export module — формирование CSV, XLSX и SPSS CSV;
+
 Containerization — Docker Compose.
+
+
 Общая схема работы
+
 В систему поступает анамнез пациента: идентификатор пациента, дата записи и текст анамнеза.
 Запись сохраняется и отправляется в очередь обработки.
 Модуль обработки получает схему структурирования и передает текст в локальную LLM.
@@ -50,15 +60,27 @@ Containerization — Docker Compose.
 система сохраняет параметры фильтрации и состав датасета, обеспечивая воспроизводимость выборок;
 сомнительные значения не скрываются, а помечаются для ручной проверки врачом или исследователем;
 архитектура разделяет пользовательский контур и контур интеллектуальной обработки, что упрощает масштабирование и сопровождение.
+
+
 Технологический стек
+
 Frontend:        React, TypeScript, Vite
+
 Backend:         ASP.NET Core, C#, Entity Framework Core
+
 Database:        PostgreSQL
+
 AI module:       Python, Qwen, LM Studio
+
 Queue:           RabbitMQ
+
 Storage:         MinIO
+
 Export:          CSV, XLSX, SPSS CSV
+
 Infrastructure:  Docker, Docker Compose
+
+
 Результат
 
 В рамках проекта реализован прототип системы, позволяющий пройти полный цикл подготовки исследовательского датасета: от загрузки текстового анамнеза до получения структурированной таблицы для анализа.
